@@ -18,7 +18,6 @@ info:
       aiida_profile: mc3d-pbesol-v1-supercon
     pbesol-v1-fermisurf:
       aiida_profile: mc3d-pbesol-v1-fermisurf
-      bxsf_root_path: ~/mcxd/fermi-surfaces/test_data_mc3d/stash_bxsf
     pbesol-v2:
       aiida_profile: mc3d-pbesol-v2
   # --------------------------------- #

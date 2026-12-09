@@ -1,112 +1,66 @@
 #!/usr/bin/env python
+"""Round the BXSF band energies to shrink them, brotli-compress and upload to S3.
 
-import brotli
-import shutil
+The file is otherwise unchanged: header, grid and line layout are kept as they are.
+"""
+
+import json
+import re
 import tempfile
 from pathlib import Path
 
-import convert_bxsf
+import brotli
 import py7zr
 from tqdm import tqdm
 
 from mcxd_web_pipeline.config import CONFIG
-from mcxd_web_pipeline.mc_mongo_injector import McMongoInjector
+from mcxd_web_pipeline.mc_mongo_injector import get_data_folder
 from mcxd_web_pipeline.s3_utils import upload_file_to_s3
 
-BXSF_ARCHIVE_NAME = "bxsf.7z"
+DATASET_DIR = get_data_folder("mc3d") / "pbesol-v1" / "fermisurf" / "mc3d_3materials_20261209"
 BXSF_FILE_NAME = "wjl.bxsf"
+S3_PREFIX = "mc3d/pbesol-v1_fermisurf/dev"
 
-ENERGY_WINDOW = [-2, 2]  # eV
-RESOLUTION = 30
-
-FERMI_SURF_BASE_COLL = "pbesol-v1_fermisurf_base"
-
-
-def get_bxsf_path_from_uuid(uuid, bxsf_root_path):
-    """The path is sharded based on the 4 digits of the uuid"""
-    part1 = uuid[:2]
-    part2 = uuid[2:4]
-    part3 = uuid[4:]
-    return bxsf_root_path / part1 / part2 / part3 / BXSF_ARCHIVE_NAME
+# 1 meV: well below the SKEAF smearing (10 meV) and the ±50 meV Fermi shifts.
+# Brotli size of AgN: 1.63 MB unrounded, 0.80 MB at 4 decimals, 0.66 MB at 3.
+DECIMALS = 3
+# Band energies are the only numbers written in exponent form (header values are not).
+BAND_ENERGY = re.compile(r"-?\d+\.\d+e[+-]\d+")
 
 
-def extract_and_process(
-    path: Path, mc3d_id: str, s3_prefix: str, compressionlevel: int = 11
-):
-    """Extract the .7z to a temp folder, generate the json, gzip and upload."""
-    if not path.exists():
-        raise FileNotFoundError(path)
+def round_bxsf(text: str, decimals: int = DECIMALS) -> str:
+    # "+ 0.0" turns -0.0 into 0.0, so no "-0.000" appears
+    return BAND_ENERGY.sub(
+        lambda m: f"{round(float(m.group()), decimals) + 0.0:.{decimals}f}", text
+    )
 
+
+def process_and_upload(archive_path, mc3d_id: str, quality: int = 11):
     with tempfile.TemporaryDirectory() as tmpdir:
         tmpdir = Path(tmpdir)
-
-        with py7zr.SevenZipFile(path, mode="r") as z:
+        with py7zr.SevenZipFile(archive_path, mode="r") as z:
             z.extractall(path=tmpdir)
-
         bxsf_path = tmpdir / BXSF_FILE_NAME
-
         if not bxsf_path.exists():
-            raise FileNotFoundError(f"{BXSF_FILE_NAME} was not found after extraction")
+            raise FileNotFoundError(f"{BXSF_FILE_NAME} not in {archive_path}")
 
-        json_path = tmpdir / f"{mc3d_id}.json"
-
-        convert_bxsf.prepare_json(
-            bxsf_path,
-            energy_window=ENERGY_WINDOW,
-            resolution=RESOLUTION,
-            output_path=json_path,
-        )
-
-        br_path = json_path.with_suffix(json_path.suffix + ".br")
-
-        with json_path.open("rb") as f_in:
-            compressed_data = brotli.compress(f_in.read(), quality=compressionlevel)
-
-        with br_path.open("wb") as f_out:
-            f_out.write(compressed_data)
-
-        if not br_path.exists():
-            raise RuntimeError(f"Gzip step failed to produce: {br_path}")
-
-        s3_extras = {
-            "ContentType": "application/json",  # tell client its json
-            "ContentEncoding": "br",  # with br header
-        }
+        br_path = tmpdir / f"{mc3d_id}.bxsf.br"
+        text = round_bxsf(bxsf_path.read_text())
+        br_path.write_bytes(brotli.compress(text.encode(), quality=quality))
         upload_file_to_s3(
-            br_path,
+            str(br_path),
             CONFIG["s3"]["public_bucket"],
-            f"{s3_prefix}/{mc3d_id}.json",
-            s3_extras,
+            f"{S3_PREFIX}/{mc3d_id}.bxsf",
+            {"ContentType": "text/plain", "ContentEncoding": "br"},
         )
 
 
 def convert_and_upload_all():
     """
-    Convert all BXSF files to json and upload to S3.
-    # check at https://rgw.cscs.ch/matcloud:mc-discover-mcxd-public/mc3d/pbesol-v1_fermisurf/mc3d-55055.json
+    Round, compress and upload every BXSF listed in the dataset manifest.
+    # check at https://rgw.cscs.ch/matcloud:mc-discover-mcxd-public/mc3d/pbesol-v1_fermisurf/dev/mc3d-10370.bxsf
     """
-    # Get the wannier calcjob UUIDs from MongoDB
-    mmi = McMongoInjector(mcxd_type="mc3d")
-    if FERMI_SURF_BASE_COLL not in mmi.db.list_collection_names():
-        raise RuntimeError(f"Collection not found: {FERMI_SURF_BASE_COLL}")
-    base_coll = mmi.db[FERMI_SURF_BASE_COLL]
-    ids_and_wjl_uuids = list(base_coll.find({}, {"wannierjl_calcjob_uuid": 1}))
-
-    bxsf_root_path = Path(
-        CONFIG["info"]["mc3d"]["pbesol-v1-fermisurf"]["bxsf_root_path"]
-    ).expanduser()
-
-    s3_prefix = "mc3d/pbesol-v1_fermisurf/dev"
-
-    print(
-        f"Found {len(ids_and_wjl_uuids)} entries to process from MongoDB {FERMI_SURF_BASE_COLL}"
-    )
-    print(f"Finding corresponding BXSF files from {bxsf_root_path}")
-    print(f"Converting and uploading to S3: {s3_prefix}")
-
-    for entry in tqdm(ids_and_wjl_uuids):
-        mcxd_id = entry["_id"]
-        wjl_uuid = entry["wannierjl_calcjob_uuid"]
-
-        path = get_bxsf_path_from_uuid(wjl_uuid, bxsf_root_path)
-        extract_and_process(path, mcxd_id, s3_prefix)
+    manifest = json.loads((DATASET_DIR / "manifest.json").read_text())
+    print(f"Uploading {len(manifest)} BXSF files from {DATASET_DIR} to {S3_PREFIX}")
+    for entry in tqdm(manifest):
+        process_and_upload(DATASET_DIR / entry["bxsf_file"], entry["mc3d_id"].split("/")[0])

@@ -85,8 +85,7 @@ def mc3d_run_supercon_phonon_vis(regen):
 
 @mc3d.command("run-fermisurf-bxsf")
 def mc3d_run_fermisurf_bxsf():
-    """Convert and upload all PBESOL v1 fermisurf BXSF files to the dev S3 path."""
-    # We no longer pass a flag; it is hardcoded to dev logic inside
+    """Round, brotli-compress and upload the PBESOL v1 fermisurf BXSF files to the dev S3 path."""
     fermisurf.convert_and_upload_all()
 
 
