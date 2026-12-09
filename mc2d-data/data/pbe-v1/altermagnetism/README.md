@@ -5,7 +5,7 @@ This folder contains the source and formatted data for a high-throughput study o
 - Self-consistent Hubbard U values.
 - Maximum spin splittings and maximum spin splittings near the Fermi level.
 - Electronic band gaps of the reported altermagnetic states.
-- Energy differences relative to competing magnetic states, normalized per magnetic atom.
+- Energy differences relative to the lowest-energy non-altermagnetic state, normalized per magnetic atom.
 - Sampled Hubbard U values for which altermagnetism was reported.
 - UUIDs of the altermagnet and bands workflows.
 
@@ -29,14 +29,13 @@ The source export is a JSON list containing one record per material. The generat
 | Maximum spin splitting near the Fermi level | `maximum_splitting_near_E_F_meV` | meV |
 | Band gap | `band_gap_eV` | eV |
 | Magnetic energy difference | `delta_E_min_AM_NAM_meV_per_magnetic_atom` | meV/magnetic atom |
-| Competing magnetic-state label | `competing_magnetic_state` | — |
 | Sampled U values yielding altermagnetism | `AM_for_U_values_eV` | eV |
 | Altermagnet workflow UUID | `altermagnets_workchain_uuid` | — |
 | Bands workflow UUID | `pw_bands_workchain_uuid` | — |
 
 The numerical results are preserved as supplied, without unit conversion or energy-sign changes. Maximum splitting covers the full 2D Brillouin zone and all included electronic states. Near-Fermi splitting refers to the highest occupied states for insulators and partially occupied states for metals, with the insulating reference at the valence-band maximum. It is not defined by an invented fixed energy window. See `METHODOLOGY.md` for the scientific procedure and `REVIEW_NOTES.md` for the revision history and remaining integration details.
 
-The U-value array records discrete sampled values; it does not define a continuous interval. FM and AFM are the supplied competitor labels. A non-altermagnetic competitor is not necessarily nonmagnetic. Reported zero energy differences are retained at their supplied precision.
+The U-value array records discrete sampled values; it does not define a continuous interval. The energy difference is computed from the screening archive to 0.1 meV, so it can differ from the integer values in the paper's Table 1 by rounding.
 
 The five numerical index columns in `meta.json` are Hubbard U, maximum splitting, near-Fermi splitting, band gap, and magnetic energy difference. Their `data_path` values match the corresponding keys in each material record. The proposed `am_` data labels require frontend integration review.
 
@@ -47,6 +46,8 @@ Paths below are relative to this contribution folder.
 | Information | Path |
 | --- | --- |
 | Original results export | `original_data/altermagnets_data.json` |
+| Screening AiiDA archive (not in git) | `original_data/screened_2D_altermagnets.aiida` |
+| Refined bands AiiDA archive (not in git) | `original_data/refined_GSAM_PWBandsWorkChain.aiida` |
 | Generated per-material data | `base.json` |
 | Landing-page column metadata | `meta.json` |
 | Data-generation script | `scripts/gen.py` |
@@ -85,22 +86,30 @@ The following mappings are taken from the supplied results export. They have not
 | CuH6(CN2)4 | [mc2d-727](https://mc2d.materialscloud.org/#/details/mc2d-727) |
 | VF4 | [mc2d-1010](https://mc2d.materialscloud.org/#/details/mc2d-1010) |
 
-For ReCl₃ (mc2d-1326), the unavailable pw_bands_workchain_uuid is represented as null in base.json. The workflow UUIDs identify calculation workflows, rather than their output bandstructure nodes.
+The workflow UUIDs are taken from the AiiDA archives, not the results export. They identify calculation workflows, rather than their output bandstructure nodes.
 
 ## Generating base.json
 
-Place this folder at `mc2d-data/data/<version>/altermagnetism/`, after confirming the version and section name with the maintainers. From inside the contribution folder, run:
+`gen.py` needs `aiida-core` and the two AiiDA archives. The archives are too large for git: place them in `original_data/`, or pass their paths. From inside the contribution folder, run:
 
 ```sh
 python3 scripts/gen.py
+# or
+python3 scripts/gen.py --screening-archive /path/to/screened_2D_altermagnets.aiida \
+                       --bands-archive /path/to/refined_GSAM_PWBandsWorkChain.aiida
 ```
 
-The script uses the Python standard library. `gen.py` reads `original_data/altermagnets_data.json`, rejects duplicate or malformed MC2D IDs, removes the redundant inner `mc2d-ID` field, converts missing UUID strings to null, and writes the MC2D-ID-keyed `base.json`. It formats the supplied export; it does not rerun calculations or extract results directly from AiiDA.
+Archives in an older AiiDA format are migrated to a temporary copy; the originals are not modified.
 
-To regenerate from another export:
+`gen.py` takes the splittings, band gaps and sampled U values from `original_data/altermagnets_data.json`. The archives cannot reproduce them: their bands follow a high-symmetry path rather than the full 2D Brillouin zone, and the initial Hubbard-U scan is not included. It then:
 
-```sh
-python3 scripts/gen.py --source /path/to/results.json --output /path/to/base.json
-```
+- maps each MC2D ID to its workflows by matching the core `formula_hill` against the archived structures;
+- rejects the match unless the archived self-consistent U, rounded to 0.1 eV, equals the reported value;
+- replaces both workflow UUIDs with the archived ones, printing any that differ from the export;
+- computes the magnetic energy difference from the screening archive, (E_NAM,min − E_AM,min)/N_mag on the unrelaxed structure. The non-altermagnetic states are all computed configurations outside the workflow's altermagnet output. This replaces the export's values, which disagree with the paper for 12 materials. The archive agrees with the paper to within 1 meV for 19 of the 23 materials. The exceptions, still to be confirmed with the authors, are Fe₂SeTe (archive 311, paper 220), CuSe₂O₅ (24.3 vs 0), CoH₄(NO₄)₂ (13.6 vs 0) and CuH₄C₆S(NCl)₂ (5.6 vs 0);
+- drops the export's `competing_magnetic_state` labels, which have no counterpart in the archive or the paper;
+- rejects duplicate or malformed MC2D IDs and IDs missing from the MC2D core dataset.
 
-For the normal contribution workflow, update `original_data/altermagnets_data.json` and regenerate. **Do not hand-edit `base.json`.**
+The archives also contain Mn₈S₈Sn₂, which is excluded from this contribution (see `METHODOLOGY.md`).
+
+**Do not hand-edit `base.json`.**
