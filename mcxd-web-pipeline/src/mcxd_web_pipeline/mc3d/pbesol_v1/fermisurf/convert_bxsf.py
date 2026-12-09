@@ -17,13 +17,15 @@ from mcxd_web_pipeline.config import CONFIG
 from mcxd_web_pipeline.mc_mongo_injector import get_data_folder
 from mcxd_web_pipeline.s3_utils import upload_file_to_s3
 
-DATASET_DIR = get_data_folder("mc3d") / "pbesol-v1" / "fermisurf" / "mc3d_3materials_20261209"
+DATASET_DIR = (
+    get_data_folder("mc3d") / "pbesol-v1" / "fermisurf" / "mc3d_3materials_20261209"
+)
 BXSF_FILE_NAME = "wjl.bxsf"
 S3_PREFIX = "mc3d/pbesol-v1_fermisurf/dev"
 
 # 1 meV: well below the SKEAF smearing (10 meV) and the ±50 meV Fermi shifts.
 # Brotli size of AgN: 1.63 MB unrounded, 0.80 MB at 4 decimals, 0.66 MB at 3.
-DECIMALS = 3
+DECIMALS = 5
 # Band energies are the only numbers written in exponent form (header values are not).
 BAND_ENERGY = re.compile(r"-?\d+\.\d+e[+-]\d+")
 
@@ -63,4 +65,6 @@ def convert_and_upload_all():
     manifest = json.loads((DATASET_DIR / "manifest.json").read_text())
     print(f"Uploading {len(manifest)} BXSF files from {DATASET_DIR} to {S3_PREFIX}")
     for entry in tqdm(manifest):
-        process_and_upload(DATASET_DIR / entry["bxsf_file"], entry["mc3d_id"].split("/")[0])
+        process_and_upload(
+            DATASET_DIR / entry["bxsf_file"], entry["mc3d_id"].split("/")[0]
+        )

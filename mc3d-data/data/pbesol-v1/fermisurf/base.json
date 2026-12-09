@@ -9,6 +9,118 @@
           26,
           27,
           28
+        ],
+        "skeaf_workchains": [
+          {
+            "mf_path": "100_110",
+            "skeaf_wc_uuid": "e69bff78-270c-45dc-8308-f9e0005da45d",
+            "bands": [
+              {
+                "band_number": 25,
+                "frequency_arraydata_uuid": "a35f662e-a1b1-4e5b-ab85-6f3db69fe16a"
+              },
+              {
+                "band_number": 26,
+                "frequency_arraydata_uuid": "b03c3232-ea5a-40af-93cf-6885615d4925"
+              },
+              {
+                "band_number": 27,
+                "frequency_arraydata_uuid": "14eaf4bc-d122-41bf-a9f6-b860bb8d82ea"
+              },
+              {
+                "band_number": 28,
+                "frequency_arraydata_uuid": "c69c5c28-ff63-4cd0-87a1-2dce819773e0"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_010",
+            "skeaf_wc_uuid": "4ef8d8b9-0350-4611-bad7-7b4d504743d5",
+            "bands": [
+              {
+                "band_number": 25,
+                "frequency_arraydata_uuid": "f1ceceb0-0676-4a1a-acf2-3a8fa69deec9"
+              },
+              {
+                "band_number": 26,
+                "frequency_arraydata_uuid": "b66aa3aa-46a2-498e-a9c8-f9343f648674"
+              },
+              {
+                "band_number": 27,
+                "frequency_arraydata_uuid": "ab25192e-c05b-46fc-909e-d207781ace23"
+              },
+              {
+                "band_number": 28,
+                "frequency_arraydata_uuid": "ea4d3aa4-8afe-4336-813a-5c18dc6316ff"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_101",
+            "skeaf_wc_uuid": "df19ce9c-f91e-4a0d-8adc-bbc1d82394fd",
+            "bands": [
+              {
+                "band_number": 25,
+                "frequency_arraydata_uuid": "dbe11aa5-fadc-46fd-8cc6-49da7a381a60"
+              },
+              {
+                "band_number": 26,
+                "frequency_arraydata_uuid": "e5910486-28fd-4984-b93d-b27960f816a3"
+              },
+              {
+                "band_number": 27,
+                "frequency_arraydata_uuid": "5c68fd32-8968-47e7-b4c1-240e01bd1ebf"
+              },
+              {
+                "band_number": 28,
+                "frequency_arraydata_uuid": "8ef22fd4-6b66-4219-a448-4fb5aeae3646"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_111",
+            "skeaf_wc_uuid": "75758bd0-73dd-4867-bf96-c0aeeb561f3c",
+            "bands": [
+              {
+                "band_number": 25,
+                "frequency_arraydata_uuid": "36a9531c-7c81-4718-a162-df159f56f37b"
+              },
+              {
+                "band_number": 26,
+                "frequency_arraydata_uuid": "dc159dbc-f8c6-4bc0-833f-b9439c2ed4b9"
+              },
+              {
+                "band_number": 27,
+                "frequency_arraydata_uuid": "e9a39af3-c6d3-43f2-a57a-41290239a6c4"
+              },
+              {
+                "band_number": 28,
+                "frequency_arraydata_uuid": "399b7154-a410-4eb0-a9a1-a55c7237f8aa"
+              }
+            ]
+          },
+          {
+            "mf_path": "111_001",
+            "skeaf_wc_uuid": "01819f97-2973-4bca-8413-e98b674345d2",
+            "bands": [
+              {
+                "band_number": 25,
+                "frequency_arraydata_uuid": "149822fc-3b18-4034-8306-21cfa410ba26"
+              },
+              {
+                "band_number": 26,
+                "frequency_arraydata_uuid": "62de0ca7-7f5c-47ba-a6bd-619778c9bc17"
+              },
+              {
+                "band_number": 27,
+                "frequency_arraydata_uuid": "4e9996e6-2841-48bb-b84b-88d61c3b89b3"
+              },
+              {
+                "band_number": 28,
+                "frequency_arraydata_uuid": "5b2626f5-d7c1-4fcf-95b0-07249454685b"
+              }
+            ]
+          }
         ]
       },
       {
@@ -19,6 +131,118 @@
           26,
           27,
           28
+        ],
+        "skeaf_workchains": [
+          {
+            "mf_path": "100_110",
+            "skeaf_wc_uuid": "6675eac3-61c6-4a6e-ba73-eb033a66a044",
+            "bands": [
+              {
+                "band_number": 25,
+                "frequency_arraydata_uuid": "5a9cdfbb-ce5e-412e-b9b7-cb25836a32e6"
+              },
+              {
+                "band_number": 26,
+                "frequency_arraydata_uuid": "d173a0a2-1418-4afe-870b-ba14443bccee"
+              },
+              {
+                "band_number": 27,
+                "frequency_arraydata_uuid": "6fe2cf7a-95df-4df8-bc14-8ae3e94d30af"
+              },
+              {
+                "band_number": 28,
+                "frequency_arraydata_uuid": "5031c57a-9eba-43bf-9ee8-690934686ebc"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_010",
+            "skeaf_wc_uuid": "c52ac79f-1bca-4b3b-b89f-14c88a83d635",
+            "bands": [
+              {
+                "band_number": 25,
+                "frequency_arraydata_uuid": "4b63bec1-1e36-4b6f-9648-1eab1278f510"
+              },
+              {
+                "band_number": 26,
+                "frequency_arraydata_uuid": "e9d1c291-ad3f-47e2-8055-fbcbc85f1840"
+              },
+              {
+                "band_number": 27,
+                "frequency_arraydata_uuid": "6a591e39-e816-47fa-abd4-d675fba7424b"
+              },
+              {
+                "band_number": 28,
+                "frequency_arraydata_uuid": "f1ff5940-2d93-49cf-98db-d04a341cb188"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_101",
+            "skeaf_wc_uuid": "72b7b57d-0bf9-47fd-9e47-ab7a251d5b3d",
+            "bands": [
+              {
+                "band_number": 25,
+                "frequency_arraydata_uuid": "6aa376bc-3ce5-41a7-9d74-124812adca9e"
+              },
+              {
+                "band_number": 26,
+                "frequency_arraydata_uuid": "ace35b9f-f02b-4638-9a3b-02f68df3dcbf"
+              },
+              {
+                "band_number": 27,
+                "frequency_arraydata_uuid": "5f47834a-d022-4cd1-a1bb-ce267aedf19f"
+              },
+              {
+                "band_number": 28,
+                "frequency_arraydata_uuid": "8aa20588-95ac-4494-8137-6048580bd3a4"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_111",
+            "skeaf_wc_uuid": "f8a95f1e-6415-45ad-a6cb-0b5777cac83f",
+            "bands": [
+              {
+                "band_number": 25,
+                "frequency_arraydata_uuid": "ee5da5e7-5b74-4362-ac6e-4219b67190d5"
+              },
+              {
+                "band_number": 26,
+                "frequency_arraydata_uuid": "1d7f04da-82d0-418e-a756-5e6e818f0f05"
+              },
+              {
+                "band_number": 27,
+                "frequency_arraydata_uuid": "fcbff38e-6f61-4bec-b7c9-2ee5a4136556"
+              },
+              {
+                "band_number": 28,
+                "frequency_arraydata_uuid": "40e4213b-d3c7-4f41-9fdb-2caf6e18490d"
+              }
+            ]
+          },
+          {
+            "mf_path": "111_001",
+            "skeaf_wc_uuid": "374b154f-6b3f-4d59-bb04-0794708dcc7d",
+            "bands": [
+              {
+                "band_number": 25,
+                "frequency_arraydata_uuid": "1029314a-6c16-4d2f-be7b-d0f838e6129c"
+              },
+              {
+                "band_number": 26,
+                "frequency_arraydata_uuid": "ab1fc4fd-7b63-46c6-9332-4e509199fef2"
+              },
+              {
+                "band_number": 27,
+                "frequency_arraydata_uuid": "253a8787-4fe9-404d-8a51-689e3605a7dd"
+              },
+              {
+                "band_number": 28,
+                "frequency_arraydata_uuid": "5d3685dc-0fd8-4a54-8362-68b31ea13400"
+              }
+            ]
+          }
         ]
       },
       {
@@ -29,6 +253,118 @@
           26,
           27,
           28
+        ],
+        "skeaf_workchains": [
+          {
+            "mf_path": "100_110",
+            "skeaf_wc_uuid": "d1b43f49-16b4-41b9-bdf7-751525a9f567",
+            "bands": [
+              {
+                "band_number": 25,
+                "frequency_arraydata_uuid": "37f4487e-b2b0-4252-8d3b-72dbc4295f07"
+              },
+              {
+                "band_number": 26,
+                "frequency_arraydata_uuid": "d78529b1-196c-4cd6-8729-0ba077dc4d23"
+              },
+              {
+                "band_number": 27,
+                "frequency_arraydata_uuid": "7d36d6eb-2fa9-42e3-a3d9-d0a9f245de64"
+              },
+              {
+                "band_number": 28,
+                "frequency_arraydata_uuid": "a8455dbb-baa1-4852-919a-507b001dd59e"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_010",
+            "skeaf_wc_uuid": "d2b382a5-1018-4b71-96d4-947d155c1466",
+            "bands": [
+              {
+                "band_number": 25,
+                "frequency_arraydata_uuid": "20d95259-d9eb-424c-84a7-79d0cad2f9fa"
+              },
+              {
+                "band_number": 26,
+                "frequency_arraydata_uuid": "58ad9875-aad3-4884-9854-66a8f325a55c"
+              },
+              {
+                "band_number": 27,
+                "frequency_arraydata_uuid": "18d900bb-ec79-4907-89e7-78aabf019c59"
+              },
+              {
+                "band_number": 28,
+                "frequency_arraydata_uuid": "84021bf6-4997-4c71-af57-32dd6fbe80c8"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_101",
+            "skeaf_wc_uuid": "b646c4cb-e1ce-4536-abf2-1c55b38a8f95",
+            "bands": [
+              {
+                "band_number": 25,
+                "frequency_arraydata_uuid": "e921c227-1200-4bbc-941c-4bd7b1ae1dd6"
+              },
+              {
+                "band_number": 26,
+                "frequency_arraydata_uuid": "982faede-99cb-4cb4-a71b-8f8c55a92937"
+              },
+              {
+                "band_number": 27,
+                "frequency_arraydata_uuid": "8b693b22-1ff3-468f-b796-4245e47d2979"
+              },
+              {
+                "band_number": 28,
+                "frequency_arraydata_uuid": "310a46a9-7fe1-493c-9315-61ba07683daa"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_111",
+            "skeaf_wc_uuid": "9530aa82-4177-4c98-b9b8-a57c350d3630",
+            "bands": [
+              {
+                "band_number": 25,
+                "frequency_arraydata_uuid": "ec306ff3-2cf7-4fdf-ae81-16cb84c663f9"
+              },
+              {
+                "band_number": 26,
+                "frequency_arraydata_uuid": "4990d94f-0d44-427a-b3a5-ce3f71bcc26a"
+              },
+              {
+                "band_number": 27,
+                "frequency_arraydata_uuid": "5897afc2-453e-4b5c-94e0-12bc66499e48"
+              },
+              {
+                "band_number": 28,
+                "frequency_arraydata_uuid": "5b387d92-e593-423e-9dd2-2712798b4d5a"
+              }
+            ]
+          },
+          {
+            "mf_path": "111_001",
+            "skeaf_wc_uuid": "7f7e0704-2548-47d5-9887-8e8b0da77d46",
+            "bands": [
+              {
+                "band_number": 25,
+                "frequency_arraydata_uuid": "d151deec-2b86-4618-87ae-d1b33d656b82"
+              },
+              {
+                "band_number": 26,
+                "frequency_arraydata_uuid": "75abbc8f-b9c0-4acb-a6b6-dedafc84aabb"
+              },
+              {
+                "band_number": 27,
+                "frequency_arraydata_uuid": "dfccde78-eee6-4d2b-8068-f6045a3e6d95"
+              },
+              {
+                "band_number": 28,
+                "frequency_arraydata_uuid": "b82125fa-1fda-4862-bfbf-b9c6d7ee2cae"
+              }
+            ]
+          }
         ]
       }
     ]
@@ -45,6 +381,128 @@
           140,
           141,
           142
+        ],
+        "skeaf_workchains": [
+          {
+            "mf_path": "100_110",
+            "skeaf_wc_uuid": "2f8379d5-958d-4299-8e48-70d6dd776d6d",
+            "bands": [
+              {
+                "band_number": 137,
+                "frequency_arraydata_uuid": "be8488c8-988c-46db-8049-cf3e3b3131e1"
+              },
+              {
+                "band_number": 138,
+                "frequency_arraydata_uuid": "5717799d-953f-439a-9f18-95329a14b155"
+              },
+              {
+                "band_number": 139,
+                "frequency_arraydata_uuid": "abdfedb3-8e82-4699-8be7-80b0d3d7f282"
+              },
+              {
+                "band_number": 140,
+                "frequency_arraydata_uuid": "126150bc-97a1-4c1e-b931-bbc07d70f6c9"
+              },
+              {
+                "band_number": 141,
+                "frequency_arraydata_uuid": "5f3284a1-bbf7-432e-90a8-10e150f9b58c"
+              },
+              {
+                "band_number": 142,
+                "frequency_arraydata_uuid": "a36e2a40-a0a8-4a31-856f-f5c8db7e2c99"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_101",
+            "skeaf_wc_uuid": "47125d44-8187-4c81-ae4a-a3698510e43a",
+            "bands": [
+              {
+                "band_number": 137,
+                "frequency_arraydata_uuid": "ccad7171-8c34-4cdc-9789-5737ab2dbb44"
+              },
+              {
+                "band_number": 138,
+                "frequency_arraydata_uuid": "5a295050-b5a4-4a12-af72-8806a088c744"
+              },
+              {
+                "band_number": 139,
+                "frequency_arraydata_uuid": "c9eccfc3-cc1d-4f68-90ba-25cfdc132beb"
+              },
+              {
+                "band_number": 140,
+                "frequency_arraydata_uuid": "1a0428a2-bde6-4f72-a8d8-97cc311e51be"
+              },
+              {
+                "band_number": 141,
+                "frequency_arraydata_uuid": "6d70b214-f420-4685-81b3-73cfd3a73e28"
+              },
+              {
+                "band_number": 142,
+                "frequency_arraydata_uuid": "978b2f50-c2e0-4169-8451-462c82528f9c"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_111",
+            "skeaf_wc_uuid": "b5872685-f5f7-446d-9f4a-ddcb2f5676f8",
+            "bands": [
+              {
+                "band_number": 137,
+                "frequency_arraydata_uuid": "3d8055ae-3aa2-4e2b-9f97-963bf000d623"
+              },
+              {
+                "band_number": 138,
+                "frequency_arraydata_uuid": "1e36c938-8a07-4cd0-bf56-c1c9a859a2b1"
+              },
+              {
+                "band_number": 139,
+                "frequency_arraydata_uuid": "2f73cb00-f52f-490d-a4cc-2d5b2daa372e"
+              },
+              {
+                "band_number": 140,
+                "frequency_arraydata_uuid": "34cdf79c-ddd5-42a1-835f-1cdf56a686a1"
+              },
+              {
+                "band_number": 141,
+                "frequency_arraydata_uuid": "cfefd482-96f0-4244-88ba-31603a5d40bc"
+              },
+              {
+                "band_number": 142,
+                "frequency_arraydata_uuid": "aa64c97c-182c-4558-9ba2-7703efe66c2f"
+              }
+            ]
+          },
+          {
+            "mf_path": "111_001",
+            "skeaf_wc_uuid": "38c7fda7-b59e-4743-b9e3-602d8abd9205",
+            "bands": [
+              {
+                "band_number": 137,
+                "frequency_arraydata_uuid": "83ac5726-e6b6-4ce0-b7cf-34aedd4eece1"
+              },
+              {
+                "band_number": 138,
+                "frequency_arraydata_uuid": "147b8e5b-00a8-4fbb-8477-69c736f40c6a"
+              },
+              {
+                "band_number": 139,
+                "frequency_arraydata_uuid": "1750fe7d-144e-4071-8482-7e6dbeaa5cdd"
+              },
+              {
+                "band_number": 140,
+                "frequency_arraydata_uuid": "f1ba7e31-98ee-4f37-a0c5-31117b6e4584"
+              },
+              {
+                "band_number": 141,
+                "frequency_arraydata_uuid": "ae40ce14-f140-4b94-a715-3425d68169a0"
+              },
+              {
+                "band_number": 142,
+                "frequency_arraydata_uuid": "0705ff0f-df4d-4b5c-b2f1-ecc9bde98de4"
+              }
+            ]
+          }
         ]
       },
       {
@@ -57,6 +515,128 @@
           140,
           141,
           142
+        ],
+        "skeaf_workchains": [
+          {
+            "mf_path": "100_110",
+            "skeaf_wc_uuid": "9c53302f-3980-42f8-939f-0fa2df24db3d",
+            "bands": [
+              {
+                "band_number": 137,
+                "frequency_arraydata_uuid": "3a6c9139-ad66-46ef-b9f5-019da0c11452"
+              },
+              {
+                "band_number": 138,
+                "frequency_arraydata_uuid": "19113589-17cd-4284-a742-22b8ae9258c9"
+              },
+              {
+                "band_number": 139,
+                "frequency_arraydata_uuid": "fcf91605-2c89-46f4-a233-8c0ca1a72505"
+              },
+              {
+                "band_number": 140,
+                "frequency_arraydata_uuid": "4fd06a2c-ceb5-4a55-8ab4-c684f84be372"
+              },
+              {
+                "band_number": 141,
+                "frequency_arraydata_uuid": "5a1940bd-174c-4962-9e76-7ff87f2f77e3"
+              },
+              {
+                "band_number": 142,
+                "frequency_arraydata_uuid": "f1c1937a-08d0-4c9f-8638-7f14f6791e80"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_101",
+            "skeaf_wc_uuid": "9471e10c-5d6f-47ce-bc91-82bb260767bc",
+            "bands": [
+              {
+                "band_number": 137,
+                "frequency_arraydata_uuid": "ed104915-52bb-4e5e-856b-47a8447b5673"
+              },
+              {
+                "band_number": 138,
+                "frequency_arraydata_uuid": "206fba45-2abc-4fe6-aec1-2497618dd01a"
+              },
+              {
+                "band_number": 139,
+                "frequency_arraydata_uuid": "70899ad7-a865-41bc-97c7-cddaae9b7bb6"
+              },
+              {
+                "band_number": 140,
+                "frequency_arraydata_uuid": "9f681096-8ccd-426f-9411-8657ef46d029"
+              },
+              {
+                "band_number": 141,
+                "frequency_arraydata_uuid": "2f3fa773-fcdd-423e-a18c-b2646afa1e83"
+              },
+              {
+                "band_number": 142,
+                "frequency_arraydata_uuid": "9ee9df6b-e590-4747-abd5-3d466e7deebc"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_111",
+            "skeaf_wc_uuid": "b18549a7-c62e-44d2-8587-b32fba2ec252",
+            "bands": [
+              {
+                "band_number": 137,
+                "frequency_arraydata_uuid": "d352aa25-11a8-4b10-9cb2-54c48ec6b239"
+              },
+              {
+                "band_number": 138,
+                "frequency_arraydata_uuid": "13d40395-b710-4ce5-89fb-8eea2293e27e"
+              },
+              {
+                "band_number": 139,
+                "frequency_arraydata_uuid": "4da4cffb-9268-4832-9f3a-11f05aff14a4"
+              },
+              {
+                "band_number": 140,
+                "frequency_arraydata_uuid": "aa3c17a7-7336-4ad0-852d-51183102b151"
+              },
+              {
+                "band_number": 141,
+                "frequency_arraydata_uuid": "73d4ccb2-1123-46d3-981b-0c55395714bf"
+              },
+              {
+                "band_number": 142,
+                "frequency_arraydata_uuid": "87a37b06-0edd-4718-a449-d04c15490b01"
+              }
+            ]
+          },
+          {
+            "mf_path": "111_001",
+            "skeaf_wc_uuid": "0fe0273b-94ab-4720-b73d-9cf0848cf74f",
+            "bands": [
+              {
+                "band_number": 137,
+                "frequency_arraydata_uuid": "0cf266de-f9ba-4b83-a206-9c1123ae2fac"
+              },
+              {
+                "band_number": 138,
+                "frequency_arraydata_uuid": "1d2ba295-bf5b-4fbd-8f04-08cf75af8dc0"
+              },
+              {
+                "band_number": 139,
+                "frequency_arraydata_uuid": "85a6b11b-72c4-40d5-b54a-4688c34ff283"
+              },
+              {
+                "band_number": 140,
+                "frequency_arraydata_uuid": "0df8073f-3c39-40e1-9a03-89ef1673f7b5"
+              },
+              {
+                "band_number": 141,
+                "frequency_arraydata_uuid": "41e2c97d-a929-48aa-a026-404a65819698"
+              },
+              {
+                "band_number": 142,
+                "frequency_arraydata_uuid": "d18d4c2e-7af3-46d0-9e25-891cee4de457"
+              }
+            ]
+          }
         ]
       },
       {
@@ -69,6 +649,128 @@
           140,
           141,
           142
+        ],
+        "skeaf_workchains": [
+          {
+            "mf_path": "100_110",
+            "skeaf_wc_uuid": "c694d861-aaa8-43ac-a476-df3af915583f",
+            "bands": [
+              {
+                "band_number": 137,
+                "frequency_arraydata_uuid": "c0da0f0b-9b7b-4cdd-9877-63be8bbe73d9"
+              },
+              {
+                "band_number": 138,
+                "frequency_arraydata_uuid": "4bd4eff0-332c-4dde-9307-c7696a819998"
+              },
+              {
+                "band_number": 139,
+                "frequency_arraydata_uuid": "8d219639-721e-4fce-8f67-a8d8557b0522"
+              },
+              {
+                "band_number": 140,
+                "frequency_arraydata_uuid": "469dca98-0982-4935-9b80-f36a158e606c"
+              },
+              {
+                "band_number": 141,
+                "frequency_arraydata_uuid": "d484d6db-24da-45b8-ae3b-6f093a065673"
+              },
+              {
+                "band_number": 142,
+                "frequency_arraydata_uuid": "4a9acc35-3806-440a-96b3-efa3109dfb33"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_101",
+            "skeaf_wc_uuid": "325abe15-c9c8-4ba7-b700-7d0e7658d191",
+            "bands": [
+              {
+                "band_number": 137,
+                "frequency_arraydata_uuid": "5797585c-125c-4df6-a09a-8c96a57babc1"
+              },
+              {
+                "band_number": 138,
+                "frequency_arraydata_uuid": "38d194a3-c276-4c99-99cf-c864d624a6e3"
+              },
+              {
+                "band_number": 139,
+                "frequency_arraydata_uuid": "07a53fcc-472f-4a31-bcbd-4a95129db4d9"
+              },
+              {
+                "band_number": 140,
+                "frequency_arraydata_uuid": "e36afcee-aaad-40a1-83d7-bd6e11dcaf78"
+              },
+              {
+                "band_number": 141,
+                "frequency_arraydata_uuid": "7a060481-1fbf-4a99-8bc2-1a96c720b32b"
+              },
+              {
+                "band_number": 142,
+                "frequency_arraydata_uuid": "d3082f39-89ce-44f6-a4f5-cdea2dd7f861"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_111",
+            "skeaf_wc_uuid": "02999a16-7238-4239-b864-8fba845b89f3",
+            "bands": [
+              {
+                "band_number": 137,
+                "frequency_arraydata_uuid": "9e287023-6319-436a-94af-b3110e3d348b"
+              },
+              {
+                "band_number": 138,
+                "frequency_arraydata_uuid": "1ba857be-c8fd-4398-942c-0c24f5437457"
+              },
+              {
+                "band_number": 139,
+                "frequency_arraydata_uuid": "895ace19-86b0-4a05-a0dc-466836280171"
+              },
+              {
+                "band_number": 140,
+                "frequency_arraydata_uuid": "45560b32-9710-476b-8bd6-753b7dbc3892"
+              },
+              {
+                "band_number": 141,
+                "frequency_arraydata_uuid": "83adfe1a-12a6-4dcb-a19a-896658752c10"
+              },
+              {
+                "band_number": 142,
+                "frequency_arraydata_uuid": "0f50de9c-ba18-4b55-95af-672b7bd45efc"
+              }
+            ]
+          },
+          {
+            "mf_path": "111_001",
+            "skeaf_wc_uuid": "b08bb070-f9c2-4a9f-aa48-82ff4cf6262d",
+            "bands": [
+              {
+                "band_number": 137,
+                "frequency_arraydata_uuid": "7efed86c-41fb-4982-9481-ffe601d85427"
+              },
+              {
+                "band_number": 138,
+                "frequency_arraydata_uuid": "c4e84697-5bc3-44fb-a42b-6e23268c0bd6"
+              },
+              {
+                "band_number": 139,
+                "frequency_arraydata_uuid": "c95ca68f-3ae4-46c3-a285-b3bf5d19e591"
+              },
+              {
+                "band_number": 140,
+                "frequency_arraydata_uuid": "c3a0bac6-308d-4dae-aac3-b0632d82d261"
+              },
+              {
+                "band_number": 141,
+                "frequency_arraydata_uuid": "a7211beb-694d-44d2-9176-8f895d81f09e"
+              },
+              {
+                "band_number": 142,
+                "frequency_arraydata_uuid": "de8b34a3-22fb-47f6-8e0f-8d3ac099c994"
+              }
+            ]
+          }
         ]
       }
     ]
@@ -82,6 +784,98 @@
           7,
           8,
           9
+        ],
+        "skeaf_workchains": [
+          {
+            "mf_path": "100_110",
+            "skeaf_wc_uuid": "d91e2cf7-14b3-41c3-a2d1-fa710f3bd6ce",
+            "bands": [
+              {
+                "band_number": 7,
+                "frequency_arraydata_uuid": "57f5f390-34d7-4d4a-9600-6413a5d3db50"
+              },
+              {
+                "band_number": 8,
+                "frequency_arraydata_uuid": "ac2c2193-db1e-43a3-88fe-b31717d0e7cd"
+              },
+              {
+                "band_number": 9,
+                "frequency_arraydata_uuid": "66305703-30f9-495a-a422-7f5c50f96c8f"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_010",
+            "skeaf_wc_uuid": "235715aa-c84c-4ed8-a371-95da0726f97d",
+            "bands": [
+              {
+                "band_number": 7,
+                "frequency_arraydata_uuid": "bbd40834-2e67-46a2-9d84-465413193e1f"
+              },
+              {
+                "band_number": 8,
+                "frequency_arraydata_uuid": "f1955887-e8e2-4aa4-9840-bf7d020628a8"
+              },
+              {
+                "band_number": 9,
+                "frequency_arraydata_uuid": "f622ed72-8397-479b-b235-09fcae944956"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_101",
+            "skeaf_wc_uuid": "0b247c03-0614-40ef-bad4-e440a01b0372",
+            "bands": [
+              {
+                "band_number": 7,
+                "frequency_arraydata_uuid": "e7fcf2fd-8cc5-4508-887c-4184318980e8"
+              },
+              {
+                "band_number": 8,
+                "frequency_arraydata_uuid": "254581fd-5a94-4510-8f4f-1d3a8b177d37"
+              },
+              {
+                "band_number": 9,
+                "frequency_arraydata_uuid": "ab8b9a8e-d187-42f1-8b88-3aa34a3397c2"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_111",
+            "skeaf_wc_uuid": "9480f959-d0f1-4756-8c7b-8089bca77686",
+            "bands": [
+              {
+                "band_number": 7,
+                "frequency_arraydata_uuid": "40aa0338-9102-421a-839d-142767a97645"
+              },
+              {
+                "band_number": 8,
+                "frequency_arraydata_uuid": "85cf7b14-db7e-4cb6-bc44-7ea1ad06ee3b"
+              },
+              {
+                "band_number": 9,
+                "frequency_arraydata_uuid": "f86ebba9-168d-4513-8c6c-83c9bfa3914e"
+              }
+            ]
+          },
+          {
+            "mf_path": "111_001",
+            "skeaf_wc_uuid": "0ac1fc8f-ec1a-4b5b-910e-a40ec9c3a646",
+            "bands": [
+              {
+                "band_number": 7,
+                "frequency_arraydata_uuid": "e1f23b79-af5a-4e9b-be24-a39c709485d7"
+              },
+              {
+                "band_number": 8,
+                "frequency_arraydata_uuid": "d2a0b9ec-e818-497c-81ab-6c74b933ca7f"
+              },
+              {
+                "band_number": 9,
+                "frequency_arraydata_uuid": "23fbfeaa-a19e-4426-a7b7-14c4e398f03b"
+              }
+            ]
+          }
         ]
       },
       {
@@ -91,6 +885,98 @@
           7,
           8,
           9
+        ],
+        "skeaf_workchains": [
+          {
+            "mf_path": "100_110",
+            "skeaf_wc_uuid": "b89027db-aba4-48f4-a92e-6b0233e89e8d",
+            "bands": [
+              {
+                "band_number": 7,
+                "frequency_arraydata_uuid": "821fe989-ef6a-488d-94a4-d51b43a4ce39"
+              },
+              {
+                "band_number": 8,
+                "frequency_arraydata_uuid": "6b8ac65f-c15e-42f8-8972-d3bf5af0309f"
+              },
+              {
+                "band_number": 9,
+                "frequency_arraydata_uuid": "a6f1b9a8-0811-4495-a7f2-d08d71ff5b34"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_010",
+            "skeaf_wc_uuid": "63b6a985-0e9f-4e9f-8b9e-af0551c61e57",
+            "bands": [
+              {
+                "band_number": 7,
+                "frequency_arraydata_uuid": "9fbf059c-e0b9-4f78-91d0-34e68f9c0260"
+              },
+              {
+                "band_number": 8,
+                "frequency_arraydata_uuid": "298b4085-7113-4edb-b131-1fc3c12f25c4"
+              },
+              {
+                "band_number": 9,
+                "frequency_arraydata_uuid": "6dab640f-82b1-47c2-b76b-a5f40d091860"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_101",
+            "skeaf_wc_uuid": "637d7b74-5c94-4ce2-b143-03db6a7a509b",
+            "bands": [
+              {
+                "band_number": 7,
+                "frequency_arraydata_uuid": "22e8d2e8-4075-4e6f-89d7-e0a37e0e5f1e"
+              },
+              {
+                "band_number": 8,
+                "frequency_arraydata_uuid": "0ce2aeae-c9c9-4065-b00a-9352f86e8971"
+              },
+              {
+                "band_number": 9,
+                "frequency_arraydata_uuid": "22485230-c0ca-4503-ac47-67b8acf0095a"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_111",
+            "skeaf_wc_uuid": "f3fe3d4d-a03c-496c-85ce-7f945bbed20d",
+            "bands": [
+              {
+                "band_number": 7,
+                "frequency_arraydata_uuid": "b494336f-8330-47b0-8570-9842f7d7eacc"
+              },
+              {
+                "band_number": 8,
+                "frequency_arraydata_uuid": "2ee26042-7c8f-4005-93a4-2c50711f2da3"
+              },
+              {
+                "band_number": 9,
+                "frequency_arraydata_uuid": "a63bf178-dfc3-479d-bbb1-740667fa6a8f"
+              }
+            ]
+          },
+          {
+            "mf_path": "111_001",
+            "skeaf_wc_uuid": "76abdd6c-876c-4f63-867c-400ad40019f6",
+            "bands": [
+              {
+                "band_number": 7,
+                "frequency_arraydata_uuid": "dce7c72d-9f76-4ad4-8903-9663bf93ea62"
+              },
+              {
+                "band_number": 8,
+                "frequency_arraydata_uuid": "dd067cfb-7e25-48ce-a9a1-60bad7497611"
+              },
+              {
+                "band_number": 9,
+                "frequency_arraydata_uuid": "02d02148-2543-4a86-996b-38900328f024"
+              }
+            ]
+          }
         ]
       },
       {
@@ -100,6 +986,98 @@
           7,
           8,
           9
+        ],
+        "skeaf_workchains": [
+          {
+            "mf_path": "100_110",
+            "skeaf_wc_uuid": "aa35ebea-8d7b-4ddd-9fe4-3a335c8393d3",
+            "bands": [
+              {
+                "band_number": 7,
+                "frequency_arraydata_uuid": "83979e51-abaa-4377-a265-ffc723e04fe3"
+              },
+              {
+                "band_number": 8,
+                "frequency_arraydata_uuid": "645dd8ca-21a9-4630-85fb-930b92526164"
+              },
+              {
+                "band_number": 9,
+                "frequency_arraydata_uuid": "1925d74d-6420-4b78-82bf-e1909cd2b3ee"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_010",
+            "skeaf_wc_uuid": "8336269a-9f41-4fa0-939f-72de77c464ab",
+            "bands": [
+              {
+                "band_number": 7,
+                "frequency_arraydata_uuid": "ab296fae-01c5-4982-9049-9d7cb619e847"
+              },
+              {
+                "band_number": 8,
+                "frequency_arraydata_uuid": "9fd7531a-2529-4bbf-8679-cd69c4082f60"
+              },
+              {
+                "band_number": 9,
+                "frequency_arraydata_uuid": "5487b34b-6f4c-4b1c-8cc3-0a2498bded52"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_101",
+            "skeaf_wc_uuid": "f051c4db-a0a5-482d-985d-271c7fe36c2d",
+            "bands": [
+              {
+                "band_number": 7,
+                "frequency_arraydata_uuid": "0add66df-d445-42ad-94f5-b7a5120885ae"
+              },
+              {
+                "band_number": 8,
+                "frequency_arraydata_uuid": "2419c0a5-cf1b-4ce7-9f2a-20b0833903cd"
+              },
+              {
+                "band_number": 9,
+                "frequency_arraydata_uuid": "91d99bf9-46eb-4f77-9456-cfa649d42ddd"
+              }
+            ]
+          },
+          {
+            "mf_path": "110_111",
+            "skeaf_wc_uuid": "8f232790-aac3-4c36-b1de-9446aba3075a",
+            "bands": [
+              {
+                "band_number": 7,
+                "frequency_arraydata_uuid": "76fa78b3-87b2-42f1-bd41-ab293fb32bc7"
+              },
+              {
+                "band_number": 8,
+                "frequency_arraydata_uuid": "4cabe6d9-ad3a-420c-af57-8254ec00ec4d"
+              },
+              {
+                "band_number": 9,
+                "frequency_arraydata_uuid": "7a62864b-6686-4fdb-b7ab-c06a8b290ea9"
+              }
+            ]
+          },
+          {
+            "mf_path": "111_001",
+            "skeaf_wc_uuid": "e8083db9-304f-4721-8f1c-d95f6d19c39c",
+            "bands": [
+              {
+                "band_number": 7,
+                "frequency_arraydata_uuid": "7377a468-508c-43a1-9ac0-22c4aa7935df"
+              },
+              {
+                "band_number": 8,
+                "frequency_arraydata_uuid": "99e7d56b-f971-401a-af9c-5afceefba197"
+              },
+              {
+                "band_number": 9,
+                "frequency_arraydata_uuid": "dd114781-4f77-4637-819b-5a7137fdaf83"
+              }
+            ]
+          }
         ]
       }
     ]

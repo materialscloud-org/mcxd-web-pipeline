@@ -11,6 +11,24 @@ SECTION = Path(__file__).resolve().parent.parent
 MANIFEST = SECTION / "mc3d_3materials_20261209" / "manifest.json"
 
 
+def workchain(run):
+    """The SKEAF fields the dHvA plot needs: field path and per-band frequency arrays."""
+    return {
+        "mf_path": run["mf_path"],
+        "skeaf_wc_uuid": run["skeaf_workchain_uuid"],
+        "bands": sorted(
+            (
+                {
+                    "band_number": int(label.removeprefix("band")),
+                    "frequency_arraydata_uuid": b["frequency_arraydata_uuid"],
+                }
+                for label, b in run["bands"].items()
+            ),
+            key=lambda b: b["band_number"],
+        ),
+    }
+
+
 def fermi_levels(runs):
     """One entry per Fermi shift; every SKEAF run at a shift must agree on E_F and bands."""
     levels = {}
@@ -20,7 +38,9 @@ def fermi_levels(runs):
             "energy_eV": round(r["fermi_energy_used_by_skeaf_eV"], 6),
             "bands": r["bands_crossing_fermi"],
         }
-        assert levels.setdefault(r["fermi_shift_eV"], level) == level, level
+        lv = levels.setdefault(r["fermi_shift_eV"], {**level, "skeaf_workchains": []})
+        assert {k: lv[k] for k in level} == level, level
+        lv["skeaf_workchains"].append(workchain(r))
     return sorted(levels.values(), key=lambda lv: lv["shift_eV"])
 
 

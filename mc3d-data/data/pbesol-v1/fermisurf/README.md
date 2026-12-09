@@ -9,9 +9,20 @@ Generate it with `python scripts/gen.py`. It reads only `manifest.json`.
 ```json
 "mc3d-10370": {
   "fermi_levels": [
-    {"shift_eV": -0.05, "energy_eV": 11.853021, "bands": [7, 8, 9]},
-    {"shift_eV": 0.0,   "energy_eV": 11.903022, "bands": [7, 8, 9]},
-    {"shift_eV": 0.05,  "energy_eV": 11.953023, "bands": [7, 8, 9]}
+    {
+      "shift_eV": 0.0,
+      "energy_eV": 11.903022,
+      "bands": [7, 8, 9],
+      "skeaf_workchains": [
+        {
+          "mf_path": "100_110",
+          "skeaf_wc_uuid": "...",
+          "bands": [{"band_number": 7, "frequency_arraydata_uuid": "..."}, ...]
+        },
+        ...
+      ]
+    },
+    ... (one entry each for -0.05, 0.0, +0.05 eV)
   ]
 }
 ```
@@ -19,6 +30,9 @@ Generate it with `python scripts/gen.py`. It reads only `manifest.json`.
 - `energy_eV`: the Fermi energy SKEAF used at this shift. Draw the isosurface at this value.
   Do not use the `Fermi Energy` in the BXSF header: it differs by a few meV.
 - `bands`: the BXSF band indices that cross this energy. Only these have a Fermi surface.
+- `skeaf_workchains`: one per magnetic-field path. `frequency_arraydata_uuid` is the AiiDA
+  `ArrayData` with the dHvA frequencies (`freq`, `theta`, `phi`, ...) for that band, served by
+  the `mc3d-pbesol-v1-fermisurf` AiiDA REST API.
 
 ## BXSF files
 
