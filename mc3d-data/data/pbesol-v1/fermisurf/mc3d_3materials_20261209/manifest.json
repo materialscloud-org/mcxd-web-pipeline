@@ -1,0 +1,1892 @@
+[
+  {
+    "mc3d_id": "mc3d-32486/pbesol-v1",
+    "formula_hill": "Rh4Sn4",
+    "spacegroup_number": 198,
+    "structure_uuid": "4b3380a7-c234-4007-8c6b-3d629c36997e",
+    "wannierjl_calculation_uuid": "1b5ba9df-450a-4583-a33c-1be789df9a2c",
+    "bxsf_file": "bxsf/mc3d-32486_Rh4Sn4/bxsf.7z",
+    "bxsf_source_path": "/nfs/aiida_data/paulis_n/stash_bxsf/1b/5b/a9df-450a-4583-a33c-1be789df9a2c/bxsf.7z",
+    "fermi_energy_wannier_interpolated_cold_0p01_eV": 18.611968293581,
+    "fermi_energy_wannier_interpolated_tetrahedron_eV": 18.607986859341,
+    "skeaf_runs": [
+      {
+        "fermi_shift_label": "FL-50meV",
+        "fermi_shift_eV": -0.05,
+        "mf_path": "100_110",
+        "mf_start": {
+          "name": "100",
+          "theta": 90.0,
+          "phi": 0.0
+        },
+        "mf_end": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "e69bff78-270c-45dc-8308-f9e0005da45d",
+        "fermi_energy_unshifted_eV": 18.61196818,
+        "fermi_energy_used_by_skeaf_eV": 18.56196140814513,
+        "bands_crossing_fermi": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "bands": {
+          "band25": {
+            "frequency_arraydata_uuid": "a35f662e-a1b1-4e5b-ab85-6f3db69fe16a",
+            "output_parameters_uuid": "1ec0ce57-948f-43aa-9ff1-ca1878ab9de3"
+          },
+          "band26": {
+            "frequency_arraydata_uuid": "b03c3232-ea5a-40af-93cf-6885615d4925",
+            "output_parameters_uuid": "5e42ca45-9abc-4b48-8756-733b0df5a0ed"
+          },
+          "band27": {
+            "frequency_arraydata_uuid": "14eaf4bc-d122-41bf-a9f6-b860bb8d82ea",
+            "output_parameters_uuid": "9a9f41e7-fd9d-4745-9aec-e1836d97b6e9"
+          },
+          "band28": {
+            "frequency_arraydata_uuid": "c69c5c28-ff63-4cd0-87a1-2dce819773e0",
+            "output_parameters_uuid": "7eec68d7-f1c4-4dab-8cf6-e25a2704d88e"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL-50meV",
+        "fermi_shift_eV": -0.05,
+        "mf_path": "110_010",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "010",
+          "theta": 90.0,
+          "phi": 90.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "4ef8d8b9-0350-4611-bad7-7b4d504743d5",
+        "fermi_energy_unshifted_eV": 18.61196818,
+        "fermi_energy_used_by_skeaf_eV": 18.56196140814513,
+        "bands_crossing_fermi": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "bands": {
+          "band25": {
+            "frequency_arraydata_uuid": "f1ceceb0-0676-4a1a-acf2-3a8fa69deec9",
+            "output_parameters_uuid": "a4feb6ef-6d1b-4faa-974d-e6112e392e24"
+          },
+          "band26": {
+            "frequency_arraydata_uuid": "b66aa3aa-46a2-498e-a9c8-f9343f648674",
+            "output_parameters_uuid": "195c5df4-6d3c-48b8-9c80-861117c6a6fc"
+          },
+          "band27": {
+            "frequency_arraydata_uuid": "ab25192e-c05b-46fc-909e-d207781ace23",
+            "output_parameters_uuid": "483c2940-e38b-4499-a530-58a3964b1a12"
+          },
+          "band28": {
+            "frequency_arraydata_uuid": "ea4d3aa4-8afe-4336-813a-5c18dc6316ff",
+            "output_parameters_uuid": "d618d888-6dfc-49c6-bcf3-a3dfc523d472"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL-50meV",
+        "fermi_shift_eV": -0.05,
+        "mf_path": "110_101",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "101",
+          "theta": 45.0,
+          "phi": 0.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "df19ce9c-f91e-4a0d-8adc-bbc1d82394fd",
+        "fermi_energy_unshifted_eV": 18.61196818,
+        "fermi_energy_used_by_skeaf_eV": 18.56196140814513,
+        "bands_crossing_fermi": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "bands": {
+          "band25": {
+            "frequency_arraydata_uuid": "dbe11aa5-fadc-46fd-8cc6-49da7a381a60",
+            "output_parameters_uuid": "79aceb83-b3f9-4fb9-b090-4602a275c32b"
+          },
+          "band26": {
+            "frequency_arraydata_uuid": "e5910486-28fd-4984-b93d-b27960f816a3",
+            "output_parameters_uuid": "87d2642b-c99d-4087-a854-d6cf5a0b9e87"
+          },
+          "band27": {
+            "frequency_arraydata_uuid": "5c68fd32-8968-47e7-b4c1-240e01bd1ebf",
+            "output_parameters_uuid": "3162b257-a54d-41ac-afe1-95c7334b7b1d"
+          },
+          "band28": {
+            "frequency_arraydata_uuid": "8ef22fd4-6b66-4219-a448-4fb5aeae3646",
+            "output_parameters_uuid": "a845a21c-9052-409d-8ed4-d58ed00456ca"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL-50meV",
+        "fermi_shift_eV": -0.05,
+        "mf_path": "110_111",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "75758bd0-73dd-4867-bf96-c0aeeb561f3c",
+        "fermi_energy_unshifted_eV": 18.61196818,
+        "fermi_energy_used_by_skeaf_eV": 18.56196140814513,
+        "bands_crossing_fermi": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "bands": {
+          "band25": {
+            "frequency_arraydata_uuid": "36a9531c-7c81-4718-a162-df159f56f37b",
+            "output_parameters_uuid": "3e1d341c-d6c9-472d-bc11-f83784fdaad8"
+          },
+          "band26": {
+            "frequency_arraydata_uuid": "dc159dbc-f8c6-4bc0-833f-b9439c2ed4b9",
+            "output_parameters_uuid": "af5478c5-9c46-4566-90cf-e2be20bfda45"
+          },
+          "band27": {
+            "frequency_arraydata_uuid": "e9a39af3-c6d3-43f2-a57a-41290239a6c4",
+            "output_parameters_uuid": "9b6edbfd-aa90-49ef-b393-a1eb58849e4b"
+          },
+          "band28": {
+            "frequency_arraydata_uuid": "399b7154-a410-4eb0-a9a1-a55c7237f8aa",
+            "output_parameters_uuid": "96468d44-f295-402b-8cf1-7891a3412da7"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL-50meV",
+        "fermi_shift_eV": -0.05,
+        "mf_path": "111_001",
+        "mf_start": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "001",
+          "theta": 0.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "01819f97-2973-4bca-8413-e98b674345d2",
+        "fermi_energy_unshifted_eV": 18.61196818,
+        "fermi_energy_used_by_skeaf_eV": 18.56196140814513,
+        "bands_crossing_fermi": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "bands": {
+          "band25": {
+            "frequency_arraydata_uuid": "149822fc-3b18-4034-8306-21cfa410ba26",
+            "output_parameters_uuid": "67fd55d2-babc-40fb-91f8-fcd82c2fa8f2"
+          },
+          "band26": {
+            "frequency_arraydata_uuid": "62de0ca7-7f5c-47ba-a6bd-619778c9bc17",
+            "output_parameters_uuid": "0195338d-d04c-4911-a55c-1c91835a87ef"
+          },
+          "band27": {
+            "frequency_arraydata_uuid": "4e9996e6-2841-48bb-b84b-88d61c3b89b3",
+            "output_parameters_uuid": "195da1d9-5545-4d5d-9c1d-5741915ec5a5"
+          },
+          "band28": {
+            "frequency_arraydata_uuid": "5b2626f5-d7c1-4fcf-95b0-07249454685b",
+            "output_parameters_uuid": "0097db72-d639-4484-8ffe-e6cec9db9496"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "unshifted_fermi",
+        "fermi_shift_eV": 0.0,
+        "mf_path": "100_110",
+        "mf_start": {
+          "name": "100",
+          "theta": 90.0,
+          "phi": 0.0
+        },
+        "mf_end": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "6675eac3-61c6-4a6e-ba73-eb033a66a044",
+        "fermi_energy_unshifted_eV": 18.61196818,
+        "fermi_energy_used_by_skeaf_eV": 18.611962330372133,
+        "bands_crossing_fermi": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "bands": {
+          "band25": {
+            "frequency_arraydata_uuid": "5a9cdfbb-ce5e-412e-b9b7-cb25836a32e6",
+            "output_parameters_uuid": "13f24152-204e-4edc-987d-671d9eee9ba5"
+          },
+          "band26": {
+            "frequency_arraydata_uuid": "d173a0a2-1418-4afe-870b-ba14443bccee",
+            "output_parameters_uuid": "09078bb3-ff97-4fd5-8d43-c9ee2db11ca5"
+          },
+          "band27": {
+            "frequency_arraydata_uuid": "6fe2cf7a-95df-4df8-bc14-8ae3e94d30af",
+            "output_parameters_uuid": "ac427f7d-22f6-492d-ac5f-47281ea5c2eb"
+          },
+          "band28": {
+            "frequency_arraydata_uuid": "5031c57a-9eba-43bf-9ee8-690934686ebc",
+            "output_parameters_uuid": "a0a61248-4cc5-4f58-8f60-abf11f13295c"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "unshifted_fermi",
+        "fermi_shift_eV": 0.0,
+        "mf_path": "110_010",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "010",
+          "theta": 90.0,
+          "phi": 90.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "c52ac79f-1bca-4b3b-b89f-14c88a83d635",
+        "fermi_energy_unshifted_eV": 18.61196818,
+        "fermi_energy_used_by_skeaf_eV": 18.611962330372133,
+        "bands_crossing_fermi": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "bands": {
+          "band25": {
+            "frequency_arraydata_uuid": "4b63bec1-1e36-4b6f-9648-1eab1278f510",
+            "output_parameters_uuid": "44e7cb73-8be0-461c-8923-b1785fec5f6e"
+          },
+          "band26": {
+            "frequency_arraydata_uuid": "e9d1c291-ad3f-47e2-8055-fbcbc85f1840",
+            "output_parameters_uuid": "96e1db68-8909-4c77-87e1-d73129e93a7a"
+          },
+          "band27": {
+            "frequency_arraydata_uuid": "6a591e39-e816-47fa-abd4-d675fba7424b",
+            "output_parameters_uuid": "52cb22a1-2fef-496a-abdd-12c9f10eb763"
+          },
+          "band28": {
+            "frequency_arraydata_uuid": "f1ff5940-2d93-49cf-98db-d04a341cb188",
+            "output_parameters_uuid": "b38ed904-ed0a-44d6-b4c3-66cdf45bbba5"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "unshifted_fermi",
+        "fermi_shift_eV": 0.0,
+        "mf_path": "110_101",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "101",
+          "theta": 45.0,
+          "phi": 0.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "72b7b57d-0bf9-47fd-9e47-ab7a251d5b3d",
+        "fermi_energy_unshifted_eV": 18.61196818,
+        "fermi_energy_used_by_skeaf_eV": 18.611962330372133,
+        "bands_crossing_fermi": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "bands": {
+          "band25": {
+            "frequency_arraydata_uuid": "6aa376bc-3ce5-41a7-9d74-124812adca9e",
+            "output_parameters_uuid": "92bb7f6e-1ace-4693-8887-70d917b057a1"
+          },
+          "band26": {
+            "frequency_arraydata_uuid": "ace35b9f-f02b-4638-9a3b-02f68df3dcbf",
+            "output_parameters_uuid": "747f8e60-9fc0-409a-823d-72a5b321d0ae"
+          },
+          "band27": {
+            "frequency_arraydata_uuid": "5f47834a-d022-4cd1-a1bb-ce267aedf19f",
+            "output_parameters_uuid": "8be5c743-3ba3-470d-90b7-a058f86e8867"
+          },
+          "band28": {
+            "frequency_arraydata_uuid": "8aa20588-95ac-4494-8137-6048580bd3a4",
+            "output_parameters_uuid": "d7079010-d3a7-4b1f-9a2b-0db8c99bace2"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "unshifted_fermi",
+        "fermi_shift_eV": 0.0,
+        "mf_path": "110_111",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "f8a95f1e-6415-45ad-a6cb-0b5777cac83f",
+        "fermi_energy_unshifted_eV": 18.61196818,
+        "fermi_energy_used_by_skeaf_eV": 18.611962330372133,
+        "bands_crossing_fermi": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "bands": {
+          "band25": {
+            "frequency_arraydata_uuid": "ee5da5e7-5b74-4362-ac6e-4219b67190d5",
+            "output_parameters_uuid": "398da9fc-d379-4cf3-bd47-98899095501f"
+          },
+          "band26": {
+            "frequency_arraydata_uuid": "1d7f04da-82d0-418e-a756-5e6e818f0f05",
+            "output_parameters_uuid": "6ac92828-2923-47e6-9c9d-d719e127cbf7"
+          },
+          "band27": {
+            "frequency_arraydata_uuid": "fcbff38e-6f61-4bec-b7c9-2ee5a4136556",
+            "output_parameters_uuid": "40663668-9213-40bd-8450-f99f300c4d36"
+          },
+          "band28": {
+            "frequency_arraydata_uuid": "40e4213b-d3c7-4f41-9fdb-2caf6e18490d",
+            "output_parameters_uuid": "b425b7a5-2cb7-49c5-85e5-32b9b8b2b667"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "unshifted_fermi",
+        "fermi_shift_eV": 0.0,
+        "mf_path": "111_001",
+        "mf_start": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "001",
+          "theta": 0.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "374b154f-6b3f-4d59-bb04-0794708dcc7d",
+        "fermi_energy_unshifted_eV": 18.61196818,
+        "fermi_energy_used_by_skeaf_eV": 18.611962330372133,
+        "bands_crossing_fermi": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "bands": {
+          "band25": {
+            "frequency_arraydata_uuid": "1029314a-6c16-4d2f-be7b-d0f838e6129c",
+            "output_parameters_uuid": "39db9b03-49a3-482c-8e62-ef258a3e4fd2"
+          },
+          "band26": {
+            "frequency_arraydata_uuid": "ab1fc4fd-7b63-46c6-9332-4e509199fef2",
+            "output_parameters_uuid": "829d5c91-2622-4fd4-a0ee-4a9b356e1aa1"
+          },
+          "band27": {
+            "frequency_arraydata_uuid": "253a8787-4fe9-404d-8a51-689e3605a7dd",
+            "output_parameters_uuid": "8a17285d-07cc-4045-aaf8-83b34bceb81e"
+          },
+          "band28": {
+            "frequency_arraydata_uuid": "5d3685dc-0fd8-4a54-8362-68b31ea13400",
+            "output_parameters_uuid": "b85ec565-7326-40b5-b23f-e414734dbf8c"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL+50meV",
+        "fermi_shift_eV": 0.05,
+        "mf_path": "100_110",
+        "mf_start": {
+          "name": "100",
+          "theta": 90.0,
+          "phi": 0.0
+        },
+        "mf_end": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "d1b43f49-16b4-41b9-bdf7-751525a9f567",
+        "fermi_energy_unshifted_eV": 18.61196818,
+        "fermi_energy_used_by_skeaf_eV": 18.661963252599136,
+        "bands_crossing_fermi": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "bands": {
+          "band25": {
+            "frequency_arraydata_uuid": "37f4487e-b2b0-4252-8d3b-72dbc4295f07",
+            "output_parameters_uuid": "13f0bf1d-e1a7-40ef-8d49-bd0b980f2210"
+          },
+          "band26": {
+            "frequency_arraydata_uuid": "d78529b1-196c-4cd6-8729-0ba077dc4d23",
+            "output_parameters_uuid": "8f3e9d9c-cbc8-41a7-869b-977dc3aae6e0"
+          },
+          "band27": {
+            "frequency_arraydata_uuid": "7d36d6eb-2fa9-42e3-a3d9-d0a9f245de64",
+            "output_parameters_uuid": "b3b144f4-7509-4a58-a248-b201251a58d7"
+          },
+          "band28": {
+            "frequency_arraydata_uuid": "a8455dbb-baa1-4852-919a-507b001dd59e",
+            "output_parameters_uuid": "832b8c19-295c-45ca-9484-cd2186bd3a51"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL+50meV",
+        "fermi_shift_eV": 0.05,
+        "mf_path": "110_010",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "010",
+          "theta": 90.0,
+          "phi": 90.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "d2b382a5-1018-4b71-96d4-947d155c1466",
+        "fermi_energy_unshifted_eV": 18.61196818,
+        "fermi_energy_used_by_skeaf_eV": 18.661963252599136,
+        "bands_crossing_fermi": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "bands": {
+          "band25": {
+            "frequency_arraydata_uuid": "20d95259-d9eb-424c-84a7-79d0cad2f9fa",
+            "output_parameters_uuid": "6a8cbd26-a639-424e-8b45-da5efd0cd170"
+          },
+          "band26": {
+            "frequency_arraydata_uuid": "58ad9875-aad3-4884-9854-66a8f325a55c",
+            "output_parameters_uuid": "959036a6-905f-4e6c-851b-11310f21b005"
+          },
+          "band27": {
+            "frequency_arraydata_uuid": "18d900bb-ec79-4907-89e7-78aabf019c59",
+            "output_parameters_uuid": "0d2a9d8a-bc14-48ec-bf5e-85151c38b8a5"
+          },
+          "band28": {
+            "frequency_arraydata_uuid": "84021bf6-4997-4c71-af57-32dd6fbe80c8",
+            "output_parameters_uuid": "7e4e3ab1-a3f9-4305-ae2f-a3e5abcf8d47"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL+50meV",
+        "fermi_shift_eV": 0.05,
+        "mf_path": "110_101",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "101",
+          "theta": 45.0,
+          "phi": 0.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "b646c4cb-e1ce-4536-abf2-1c55b38a8f95",
+        "fermi_energy_unshifted_eV": 18.61196818,
+        "fermi_energy_used_by_skeaf_eV": 18.661963252599136,
+        "bands_crossing_fermi": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "bands": {
+          "band25": {
+            "frequency_arraydata_uuid": "e921c227-1200-4bbc-941c-4bd7b1ae1dd6",
+            "output_parameters_uuid": "4a7732ba-4eaf-4e30-b7d9-b8a0ce76a7a7"
+          },
+          "band26": {
+            "frequency_arraydata_uuid": "982faede-99cb-4cb4-a71b-8f8c55a92937",
+            "output_parameters_uuid": "e3bb763e-f2a3-4904-a204-2e27d53f8018"
+          },
+          "band27": {
+            "frequency_arraydata_uuid": "8b693b22-1ff3-468f-b796-4245e47d2979",
+            "output_parameters_uuid": "5a62000b-aa48-4b9b-9ecc-9649a0ec9c69"
+          },
+          "band28": {
+            "frequency_arraydata_uuid": "310a46a9-7fe1-493c-9315-61ba07683daa",
+            "output_parameters_uuid": "b9e8aa19-aaa4-437d-ab87-104dc33b4169"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL+50meV",
+        "fermi_shift_eV": 0.05,
+        "mf_path": "110_111",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "9530aa82-4177-4c98-b9b8-a57c350d3630",
+        "fermi_energy_unshifted_eV": 18.61196818,
+        "fermi_energy_used_by_skeaf_eV": 18.661963252599136,
+        "bands_crossing_fermi": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "bands": {
+          "band25": {
+            "frequency_arraydata_uuid": "ec306ff3-2cf7-4fdf-ae81-16cb84c663f9",
+            "output_parameters_uuid": "ca826802-3eed-4359-a34b-d418b3ec4144"
+          },
+          "band26": {
+            "frequency_arraydata_uuid": "4990d94f-0d44-427a-b3a5-ce3f71bcc26a",
+            "output_parameters_uuid": "e560d5cf-72c2-44cd-bca4-d2ab16bd10f7"
+          },
+          "band27": {
+            "frequency_arraydata_uuid": "5897afc2-453e-4b5c-94e0-12bc66499e48",
+            "output_parameters_uuid": "cf505106-4f72-47fa-9997-5874e5a83479"
+          },
+          "band28": {
+            "frequency_arraydata_uuid": "5b387d92-e593-423e-9dd2-2712798b4d5a",
+            "output_parameters_uuid": "489308d1-631c-492b-bc38-0095a0041127"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL+50meV",
+        "fermi_shift_eV": 0.05,
+        "mf_path": "111_001",
+        "mf_start": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "001",
+          "theta": 0.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "7f7e0704-2548-47d5-9887-8e8b0da77d46",
+        "fermi_energy_unshifted_eV": 18.61196818,
+        "fermi_energy_used_by_skeaf_eV": 18.661963252599136,
+        "bands_crossing_fermi": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "bands": {
+          "band25": {
+            "frequency_arraydata_uuid": "d151deec-2b86-4618-87ae-d1b33d656b82",
+            "output_parameters_uuid": "400be46b-5118-4198-9ac7-bd83a03864d6"
+          },
+          "band26": {
+            "frequency_arraydata_uuid": "75abbc8f-b9c0-4acb-a6b6-dedafc84aabb",
+            "output_parameters_uuid": "15ecab55-9329-4b07-83b7-c7cf7728319c"
+          },
+          "band27": {
+            "frequency_arraydata_uuid": "dfccde78-eee6-4d2b-8068-f6045a3e6d95",
+            "output_parameters_uuid": "1df61b8e-75de-4c3f-812d-7134dcf7cd88"
+          },
+          "band28": {
+            "frequency_arraydata_uuid": "b82125fa-1fda-4862-bfbf-b9c6d7ee2cae",
+            "output_parameters_uuid": "fa7df835-19f2-40d1-a0fb-06d526420511"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "mc3d_id": "mc3d-20680/pbesol-v1",
+    "formula_hill": "Ga8N4V12",
+    "spacegroup_number": 213,
+    "structure_uuid": "ec1edf3f-0f12-408c-8241-d765b2f59d40",
+    "wannierjl_calculation_uuid": "59644171-fa7b-466f-b129-61f29141a524",
+    "bxsf_file": "bxsf/mc3d-20680_Ga8N4V12/bxsf.7z",
+    "bxsf_source_path": "/nfs/aiida_data/paulis_n/stash_bxsf/59/64/4171-fa7b-466f-b129-61f29141a524/bxsf.7z",
+    "fermi_energy_wannier_interpolated_cold_0p01_eV": 17.055948065348,
+    "fermi_energy_wannier_interpolated_tetrahedron_eV": 17.055172511087,
+    "skeaf_runs": [
+      {
+        "fermi_shift_label": "FL-50meV",
+        "fermi_shift_eV": -0.05,
+        "mf_path": "100_110",
+        "mf_start": {
+          "name": "100",
+          "theta": 90.0,
+          "phi": 0.0
+        },
+        "mf_end": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "2f8379d5-958d-4299-8e48-70d6dd776d6d",
+        "fermi_energy_unshifted_eV": 17.055948,
+        "fermi_energy_used_by_skeaf_eV": 17.005946314133922,
+        "bands_crossing_fermi": [
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "bands": {
+          "band137": {
+            "frequency_arraydata_uuid": "be8488c8-988c-46db-8049-cf3e3b3131e1",
+            "output_parameters_uuid": "3279e9ee-63d4-44cd-9a15-8eade51d5944"
+          },
+          "band138": {
+            "frequency_arraydata_uuid": "5717799d-953f-439a-9f18-95329a14b155",
+            "output_parameters_uuid": "ac283854-0eb7-40ca-bc66-afdc9a1f6854"
+          },
+          "band139": {
+            "frequency_arraydata_uuid": "abdfedb3-8e82-4699-8be7-80b0d3d7f282",
+            "output_parameters_uuid": "c01ebaa7-7f0c-4ab7-8369-edcb10b1fab2"
+          },
+          "band140": {
+            "frequency_arraydata_uuid": "126150bc-97a1-4c1e-b931-bbc07d70f6c9",
+            "output_parameters_uuid": "b68416fc-9cd7-4338-a5a3-382fecf77bd1"
+          },
+          "band141": {
+            "frequency_arraydata_uuid": "5f3284a1-bbf7-432e-90a8-10e150f9b58c",
+            "output_parameters_uuid": "8fa503b9-92ad-49c4-9a9d-3f5f7c28ad2a"
+          },
+          "band142": {
+            "frequency_arraydata_uuid": "a36e2a40-a0a8-4a31-856f-f5c8db7e2c99",
+            "output_parameters_uuid": "78658cd3-208f-4616-943a-7d78510386d4"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL-50meV",
+        "fermi_shift_eV": -0.05,
+        "mf_path": "110_101",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "101",
+          "theta": 45.0,
+          "phi": 0.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "47125d44-8187-4c81-ae4a-a3698510e43a",
+        "fermi_energy_unshifted_eV": 17.055948,
+        "fermi_energy_used_by_skeaf_eV": 17.005946314133922,
+        "bands_crossing_fermi": [
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "bands": {
+          "band137": {
+            "frequency_arraydata_uuid": "ccad7171-8c34-4cdc-9789-5737ab2dbb44",
+            "output_parameters_uuid": "627beee4-e7cd-4273-a124-339580642053"
+          },
+          "band138": {
+            "frequency_arraydata_uuid": "5a295050-b5a4-4a12-af72-8806a088c744",
+            "output_parameters_uuid": "945c16f5-0bca-4217-9d08-6ef527fbaea5"
+          },
+          "band139": {
+            "frequency_arraydata_uuid": "c9eccfc3-cc1d-4f68-90ba-25cfdc132beb",
+            "output_parameters_uuid": "65013724-9f7e-4912-bf81-99a7049f5356"
+          },
+          "band140": {
+            "frequency_arraydata_uuid": "1a0428a2-bde6-4f72-a8d8-97cc311e51be",
+            "output_parameters_uuid": "10f140df-0047-4200-b329-74f7783bd67f"
+          },
+          "band141": {
+            "frequency_arraydata_uuid": "6d70b214-f420-4685-81b3-73cfd3a73e28",
+            "output_parameters_uuid": "bda763d9-64d9-4f71-a6d4-f90fa948ba82"
+          },
+          "band142": {
+            "frequency_arraydata_uuid": "978b2f50-c2e0-4169-8451-462c82528f9c",
+            "output_parameters_uuid": "802e5d17-2078-4ddb-bd6a-e199e4f4b05b"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL-50meV",
+        "fermi_shift_eV": -0.05,
+        "mf_path": "110_111",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "b5872685-f5f7-446d-9f4a-ddcb2f5676f8",
+        "fermi_energy_unshifted_eV": 17.055948,
+        "fermi_energy_used_by_skeaf_eV": 17.005946314133922,
+        "bands_crossing_fermi": [
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "bands": {
+          "band137": {
+            "frequency_arraydata_uuid": "3d8055ae-3aa2-4e2b-9f97-963bf000d623",
+            "output_parameters_uuid": "fcf8c172-477f-494f-8453-ce558369df60"
+          },
+          "band138": {
+            "frequency_arraydata_uuid": "1e36c938-8a07-4cd0-bf56-c1c9a859a2b1",
+            "output_parameters_uuid": "1da78380-a0a0-4700-a525-2a3de04af898"
+          },
+          "band139": {
+            "frequency_arraydata_uuid": "2f73cb00-f52f-490d-a4cc-2d5b2daa372e",
+            "output_parameters_uuid": "232b82a9-5f73-49a0-be7b-9c1a7a57e1c3"
+          },
+          "band140": {
+            "frequency_arraydata_uuid": "34cdf79c-ddd5-42a1-835f-1cdf56a686a1",
+            "output_parameters_uuid": "6ce27bd5-58e4-4b56-8930-88191442b0c0"
+          },
+          "band141": {
+            "frequency_arraydata_uuid": "cfefd482-96f0-4244-88ba-31603a5d40bc",
+            "output_parameters_uuid": "90ea7b02-d8ed-42ae-8b06-bd271230d4fd"
+          },
+          "band142": {
+            "frequency_arraydata_uuid": "aa64c97c-182c-4558-9ba2-7703efe66c2f",
+            "output_parameters_uuid": "f28e7b33-ee16-403a-8b42-09baee04ef5f"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL-50meV",
+        "fermi_shift_eV": -0.05,
+        "mf_path": "111_001",
+        "mf_start": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "001",
+          "theta": 0.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "38c7fda7-b59e-4743-b9e3-602d8abd9205",
+        "fermi_energy_unshifted_eV": 17.055948,
+        "fermi_energy_used_by_skeaf_eV": 17.005946314133922,
+        "bands_crossing_fermi": [
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "bands": {
+          "band137": {
+            "frequency_arraydata_uuid": "83ac5726-e6b6-4ce0-b7cf-34aedd4eece1",
+            "output_parameters_uuid": "deea4d4f-7a78-49c5-b128-6ba44e9e7873"
+          },
+          "band138": {
+            "frequency_arraydata_uuid": "147b8e5b-00a8-4fbb-8477-69c736f40c6a",
+            "output_parameters_uuid": "1d6b3ead-b698-4ebb-b8a2-733b614c7d24"
+          },
+          "band139": {
+            "frequency_arraydata_uuid": "1750fe7d-144e-4071-8482-7e6dbeaa5cdd",
+            "output_parameters_uuid": "7747e779-14d9-4324-8fe3-cecc12fc0693"
+          },
+          "band140": {
+            "frequency_arraydata_uuid": "f1ba7e31-98ee-4f37-a0c5-31117b6e4584",
+            "output_parameters_uuid": "950298bd-9dbd-43cc-808e-7336f0311275"
+          },
+          "band141": {
+            "frequency_arraydata_uuid": "ae40ce14-f140-4b94-a715-3425d68169a0",
+            "output_parameters_uuid": "11a8ebbf-35c8-4db2-879d-6dec34db11c9"
+          },
+          "band142": {
+            "frequency_arraydata_uuid": "0705ff0f-df4d-4b5c-b2f1-ecc9bde98de4",
+            "output_parameters_uuid": "079522dc-b4f8-4a07-b73f-79cac309f851"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "unshifted_fermi",
+        "fermi_shift_eV": 0.0,
+        "mf_path": "100_110",
+        "mf_start": {
+          "name": "100",
+          "theta": 90.0,
+          "phi": 0.0
+        },
+        "mf_end": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "9c53302f-3980-42f8-939f-0fa2df24db3d",
+        "fermi_energy_unshifted_eV": 17.055948,
+        "fermi_energy_used_by_skeaf_eV": 17.055947236360925,
+        "bands_crossing_fermi": [
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "bands": {
+          "band137": {
+            "frequency_arraydata_uuid": "3a6c9139-ad66-46ef-b9f5-019da0c11452",
+            "output_parameters_uuid": "95af79db-cbb2-45bf-a06a-f958b02678b0"
+          },
+          "band138": {
+            "frequency_arraydata_uuid": "19113589-17cd-4284-a742-22b8ae9258c9",
+            "output_parameters_uuid": "4dada51f-c8ce-4790-a218-c6adc06cd7ac"
+          },
+          "band139": {
+            "frequency_arraydata_uuid": "fcf91605-2c89-46f4-a233-8c0ca1a72505",
+            "output_parameters_uuid": "12e2effc-0254-45f6-bf0b-55ac2bf5c13d"
+          },
+          "band140": {
+            "frequency_arraydata_uuid": "4fd06a2c-ceb5-4a55-8ab4-c684f84be372",
+            "output_parameters_uuid": "86aab8cb-854c-41a5-aded-568690e831aa"
+          },
+          "band141": {
+            "frequency_arraydata_uuid": "5a1940bd-174c-4962-9e76-7ff87f2f77e3",
+            "output_parameters_uuid": "483b3320-4953-42a5-856e-36294f9f6fca"
+          },
+          "band142": {
+            "frequency_arraydata_uuid": "f1c1937a-08d0-4c9f-8638-7f14f6791e80",
+            "output_parameters_uuid": "defe28b5-0191-405e-8470-c1faa1f72e86"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "unshifted_fermi",
+        "fermi_shift_eV": 0.0,
+        "mf_path": "110_101",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "101",
+          "theta": 45.0,
+          "phi": 0.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "9471e10c-5d6f-47ce-bc91-82bb260767bc",
+        "fermi_energy_unshifted_eV": 17.055948,
+        "fermi_energy_used_by_skeaf_eV": 17.055947236360925,
+        "bands_crossing_fermi": [
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "bands": {
+          "band137": {
+            "frequency_arraydata_uuid": "ed104915-52bb-4e5e-856b-47a8447b5673",
+            "output_parameters_uuid": "34b7f220-6b65-43a7-af92-f4fd20fe45b0"
+          },
+          "band138": {
+            "frequency_arraydata_uuid": "206fba45-2abc-4fe6-aec1-2497618dd01a",
+            "output_parameters_uuid": "8ec567e0-1f5e-4b00-b8a9-62ddecc829c8"
+          },
+          "band139": {
+            "frequency_arraydata_uuid": "70899ad7-a865-41bc-97c7-cddaae9b7bb6",
+            "output_parameters_uuid": "a7cddf54-9de1-493b-8f03-252b6df9730b"
+          },
+          "band140": {
+            "frequency_arraydata_uuid": "9f681096-8ccd-426f-9411-8657ef46d029",
+            "output_parameters_uuid": "94751695-b6c9-431e-99ea-6752d1ec9b78"
+          },
+          "band141": {
+            "frequency_arraydata_uuid": "2f3fa773-fcdd-423e-a18c-b2646afa1e83",
+            "output_parameters_uuid": "7dbab77d-0b76-4016-b7f4-af2c4e3390ee"
+          },
+          "band142": {
+            "frequency_arraydata_uuid": "9ee9df6b-e590-4747-abd5-3d466e7deebc",
+            "output_parameters_uuid": "81e0fa03-b340-4a5e-a8ad-a0b3ebe03c34"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "unshifted_fermi",
+        "fermi_shift_eV": 0.0,
+        "mf_path": "110_111",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "b18549a7-c62e-44d2-8587-b32fba2ec252",
+        "fermi_energy_unshifted_eV": 17.055948,
+        "fermi_energy_used_by_skeaf_eV": 17.055947236360925,
+        "bands_crossing_fermi": [
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "bands": {
+          "band137": {
+            "frequency_arraydata_uuid": "d352aa25-11a8-4b10-9cb2-54c48ec6b239",
+            "output_parameters_uuid": "cca45d1c-1c86-4201-bbbc-7c26ec7e2d32"
+          },
+          "band138": {
+            "frequency_arraydata_uuid": "13d40395-b710-4ce5-89fb-8eea2293e27e",
+            "output_parameters_uuid": "e5dea080-c53e-45a7-a53c-a8a340fd3696"
+          },
+          "band139": {
+            "frequency_arraydata_uuid": "4da4cffb-9268-4832-9f3a-11f05aff14a4",
+            "output_parameters_uuid": "27d553ea-a5c7-4938-b937-b726eeba1727"
+          },
+          "band140": {
+            "frequency_arraydata_uuid": "aa3c17a7-7336-4ad0-852d-51183102b151",
+            "output_parameters_uuid": "3874ee99-a5d4-4011-89e7-2a56c7ab5898"
+          },
+          "band141": {
+            "frequency_arraydata_uuid": "73d4ccb2-1123-46d3-981b-0c55395714bf",
+            "output_parameters_uuid": "fbbcb373-d7f1-4a1e-a7fe-bbf1a94598b2"
+          },
+          "band142": {
+            "frequency_arraydata_uuid": "87a37b06-0edd-4718-a449-d04c15490b01",
+            "output_parameters_uuid": "93ebb953-a72a-4cf9-92ec-83640ca9c032"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "unshifted_fermi",
+        "fermi_shift_eV": 0.0,
+        "mf_path": "111_001",
+        "mf_start": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "001",
+          "theta": 0.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "0fe0273b-94ab-4720-b73d-9cf0848cf74f",
+        "fermi_energy_unshifted_eV": 17.055948,
+        "fermi_energy_used_by_skeaf_eV": 17.055947236360925,
+        "bands_crossing_fermi": [
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "bands": {
+          "band137": {
+            "frequency_arraydata_uuid": "0cf266de-f9ba-4b83-a206-9c1123ae2fac",
+            "output_parameters_uuid": "1aa8d4fd-b5f9-421b-b1c0-8488c68055eb"
+          },
+          "band138": {
+            "frequency_arraydata_uuid": "1d2ba295-bf5b-4fbd-8f04-08cf75af8dc0",
+            "output_parameters_uuid": "3ff75292-4814-4933-adb1-93e802d4154d"
+          },
+          "band139": {
+            "frequency_arraydata_uuid": "85a6b11b-72c4-40d5-b54a-4688c34ff283",
+            "output_parameters_uuid": "6112da8e-cc95-4f2d-9962-bd5c725f00a0"
+          },
+          "band140": {
+            "frequency_arraydata_uuid": "0df8073f-3c39-40e1-9a03-89ef1673f7b5",
+            "output_parameters_uuid": "ca992dde-ee6f-444f-b7c9-b62ca14f2320"
+          },
+          "band141": {
+            "frequency_arraydata_uuid": "41e2c97d-a929-48aa-a026-404a65819698",
+            "output_parameters_uuid": "a45f1b82-5f6b-476f-880b-df6112b14608"
+          },
+          "band142": {
+            "frequency_arraydata_uuid": "d18d4c2e-7af3-46d0-9e25-891cee4de457",
+            "output_parameters_uuid": "956b1655-8124-4ab9-9741-afb06eb36616"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL+50meV",
+        "fermi_shift_eV": 0.05,
+        "mf_path": "100_110",
+        "mf_start": {
+          "name": "100",
+          "theta": 90.0,
+          "phi": 0.0
+        },
+        "mf_end": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "c694d861-aaa8-43ac-a476-df3af915583f",
+        "fermi_energy_unshifted_eV": 17.055948,
+        "fermi_energy_used_by_skeaf_eV": 17.10594815858793,
+        "bands_crossing_fermi": [
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "bands": {
+          "band137": {
+            "frequency_arraydata_uuid": "c0da0f0b-9b7b-4cdd-9877-63be8bbe73d9",
+            "output_parameters_uuid": "305724a0-43f4-43ec-8d13-df782cedb000"
+          },
+          "band138": {
+            "frequency_arraydata_uuid": "4bd4eff0-332c-4dde-9307-c7696a819998",
+            "output_parameters_uuid": "920646bd-d253-4ffe-bd90-ba59a698e094"
+          },
+          "band139": {
+            "frequency_arraydata_uuid": "8d219639-721e-4fce-8f67-a8d8557b0522",
+            "output_parameters_uuid": "1201e108-d82f-4115-8232-558164793e5f"
+          },
+          "band140": {
+            "frequency_arraydata_uuid": "469dca98-0982-4935-9b80-f36a158e606c",
+            "output_parameters_uuid": "985363eb-40b9-41a2-a53a-8653e76b32b5"
+          },
+          "band141": {
+            "frequency_arraydata_uuid": "d484d6db-24da-45b8-ae3b-6f093a065673",
+            "output_parameters_uuid": "558653a1-f665-4d21-8e4f-3ea0340ea524"
+          },
+          "band142": {
+            "frequency_arraydata_uuid": "4a9acc35-3806-440a-96b3-efa3109dfb33",
+            "output_parameters_uuid": "e87dc7ab-c817-4cd9-a8e8-c751579e7fe8"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL+50meV",
+        "fermi_shift_eV": 0.05,
+        "mf_path": "110_101",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "101",
+          "theta": 45.0,
+          "phi": 0.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "325abe15-c9c8-4ba7-b700-7d0e7658d191",
+        "fermi_energy_unshifted_eV": 17.055948,
+        "fermi_energy_used_by_skeaf_eV": 17.10594815858793,
+        "bands_crossing_fermi": [
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "bands": {
+          "band137": {
+            "frequency_arraydata_uuid": "5797585c-125c-4df6-a09a-8c96a57babc1",
+            "output_parameters_uuid": "a9e71358-9f2e-421e-9a07-b7e5a3ae7344"
+          },
+          "band138": {
+            "frequency_arraydata_uuid": "38d194a3-c276-4c99-99cf-c864d624a6e3",
+            "output_parameters_uuid": "91663c68-8dfc-420c-a138-bee634fdd736"
+          },
+          "band139": {
+            "frequency_arraydata_uuid": "07a53fcc-472f-4a31-bcbd-4a95129db4d9",
+            "output_parameters_uuid": "5babe238-e6f0-41cf-8be5-21a9e54bd829"
+          },
+          "band140": {
+            "frequency_arraydata_uuid": "e36afcee-aaad-40a1-83d7-bd6e11dcaf78",
+            "output_parameters_uuid": "597adff3-30f9-460d-b0a4-a4de4aa4aef1"
+          },
+          "band141": {
+            "frequency_arraydata_uuid": "7a060481-1fbf-4a99-8bc2-1a96c720b32b",
+            "output_parameters_uuid": "df554c1a-d02f-4d5b-915f-d8d200345d40"
+          },
+          "band142": {
+            "frequency_arraydata_uuid": "d3082f39-89ce-44f6-a4f5-cdea2dd7f861",
+            "output_parameters_uuid": "77695ceb-45dc-48b3-b54b-db80fbc5e2b6"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL+50meV",
+        "fermi_shift_eV": 0.05,
+        "mf_path": "110_111",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "02999a16-7238-4239-b864-8fba845b89f3",
+        "fermi_energy_unshifted_eV": 17.055948,
+        "fermi_energy_used_by_skeaf_eV": 17.10594815858793,
+        "bands_crossing_fermi": [
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "bands": {
+          "band137": {
+            "frequency_arraydata_uuid": "9e287023-6319-436a-94af-b3110e3d348b",
+            "output_parameters_uuid": "83e1735a-bb4e-4f89-a160-6e697bbf0574"
+          },
+          "band138": {
+            "frequency_arraydata_uuid": "1ba857be-c8fd-4398-942c-0c24f5437457",
+            "output_parameters_uuid": "1d41580a-b7b2-4141-a13f-674fd222624b"
+          },
+          "band139": {
+            "frequency_arraydata_uuid": "895ace19-86b0-4a05-a0dc-466836280171",
+            "output_parameters_uuid": "553305be-0f35-4306-b7db-54c3b9e49be5"
+          },
+          "band140": {
+            "frequency_arraydata_uuid": "45560b32-9710-476b-8bd6-753b7dbc3892",
+            "output_parameters_uuid": "939ad940-8c9a-4f31-adde-6b4f6ea3bbad"
+          },
+          "band141": {
+            "frequency_arraydata_uuid": "83adfe1a-12a6-4dcb-a19a-896658752c10",
+            "output_parameters_uuid": "f3396273-5464-4261-a300-9f12add8daeb"
+          },
+          "band142": {
+            "frequency_arraydata_uuid": "0f50de9c-ba18-4b55-95af-672b7bd45efc",
+            "output_parameters_uuid": "78f5d376-8f96-4286-b2a9-09f3c8bb58fc"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL+50meV",
+        "fermi_shift_eV": 0.05,
+        "mf_path": "111_001",
+        "mf_start": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "001",
+          "theta": 0.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "b08bb070-f9c2-4a9f-aa48-82ff4cf6262d",
+        "fermi_energy_unshifted_eV": 17.055948,
+        "fermi_energy_used_by_skeaf_eV": 17.10594815858793,
+        "bands_crossing_fermi": [
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "bands": {
+          "band137": {
+            "frequency_arraydata_uuid": "7efed86c-41fb-4982-9481-ffe601d85427",
+            "output_parameters_uuid": "a1737ce3-277e-4c2d-90e9-b6e3e48a4fe5"
+          },
+          "band138": {
+            "frequency_arraydata_uuid": "c4e84697-5bc3-44fb-a42b-6e23268c0bd6",
+            "output_parameters_uuid": "c2e205c8-6209-4c48-ad46-27a4c763bc53"
+          },
+          "band139": {
+            "frequency_arraydata_uuid": "c95ca68f-3ae4-46c3-a285-b3bf5d19e591",
+            "output_parameters_uuid": "4b226156-a19e-41f4-89df-ffc801d08082"
+          },
+          "band140": {
+            "frequency_arraydata_uuid": "c3a0bac6-308d-4dae-aac3-b0632d82d261",
+            "output_parameters_uuid": "ba2ac13b-b23f-4c90-b9b1-1cba51c0e41f"
+          },
+          "band141": {
+            "frequency_arraydata_uuid": "a7211beb-694d-44d2-9176-8f895d81f09e",
+            "output_parameters_uuid": "b1723e58-2527-4b6c-bd08-d9ce75baaf96"
+          },
+          "band142": {
+            "frequency_arraydata_uuid": "de8b34a3-22fb-47f6-8e0f-8d3ac099c994",
+            "output_parameters_uuid": "f7a4ec6e-d851-40f9-a4fc-329bfc9cf4ec"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "mc3d_id": "mc3d-10370/pbesol-v1",
+    "formula_hill": "AgN",
+    "spacegroup_number": 216,
+    "structure_uuid": "9a818fcc-9366-4fb5-8789-e25c1e03a901",
+    "wannierjl_calculation_uuid": "f9be67a6-37e3-4e99-9489-38709a55950a",
+    "bxsf_file": "bxsf/mc3d-10370_AgN/bxsf.7z",
+    "bxsf_source_path": "/nfs/aiida_data/paulis_n/stash_bxsf/f9/be/67a6-37e3-4e99-9489-38709a55950a/bxsf.7z",
+    "fermi_energy_wannier_interpolated_cold_0p01_eV": 11.903021987873,
+    "fermi_energy_wannier_interpolated_tetrahedron_eV": 11.90105029218,
+    "skeaf_runs": [
+      {
+        "fermi_shift_label": "FL-50meV",
+        "fermi_shift_eV": -0.05,
+        "mf_path": "100_110",
+        "mf_start": {
+          "name": "100",
+          "theta": 90.0,
+          "phi": 0.0
+        },
+        "mf_end": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "d91e2cf7-14b3-41c3-a2d1-fa710f3bd6ce",
+        "fermi_energy_unshifted_eV": 11.90302167,
+        "fermi_energy_used_by_skeaf_eV": 11.853021340583036,
+        "bands_crossing_fermi": [
+          7,
+          8,
+          9
+        ],
+        "bands": {
+          "band7": {
+            "frequency_arraydata_uuid": "57f5f390-34d7-4d4a-9600-6413a5d3db50",
+            "output_parameters_uuid": "e9067358-0619-4f92-85ae-e0f0a5ce0bf1"
+          },
+          "band8": {
+            "frequency_arraydata_uuid": "ac2c2193-db1e-43a3-88fe-b31717d0e7cd",
+            "output_parameters_uuid": "06bb2755-45bc-4171-9941-df10a9bc95ed"
+          },
+          "band9": {
+            "frequency_arraydata_uuid": "66305703-30f9-495a-a422-7f5c50f96c8f",
+            "output_parameters_uuid": "38e65094-9e70-48dc-a6bd-71931849c2a2"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL-50meV",
+        "fermi_shift_eV": -0.05,
+        "mf_path": "110_010",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "010",
+          "theta": 90.0,
+          "phi": 90.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "235715aa-c84c-4ed8-a371-95da0726f97d",
+        "fermi_energy_unshifted_eV": 11.90302167,
+        "fermi_energy_used_by_skeaf_eV": 11.853021340583036,
+        "bands_crossing_fermi": [
+          7,
+          8,
+          9
+        ],
+        "bands": {
+          "band7": {
+            "frequency_arraydata_uuid": "bbd40834-2e67-46a2-9d84-465413193e1f",
+            "output_parameters_uuid": "a35150a5-ba89-4257-841e-647868e6c919"
+          },
+          "band8": {
+            "frequency_arraydata_uuid": "f1955887-e8e2-4aa4-9840-bf7d020628a8",
+            "output_parameters_uuid": "c837bb3b-7e57-4f54-b0ac-b10dbeb8081c"
+          },
+          "band9": {
+            "frequency_arraydata_uuid": "f622ed72-8397-479b-b235-09fcae944956",
+            "output_parameters_uuid": "82fc4412-e767-4ecc-a877-5a48c68a57b7"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL-50meV",
+        "fermi_shift_eV": -0.05,
+        "mf_path": "110_101",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "101",
+          "theta": 45.0,
+          "phi": 0.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "0b247c03-0614-40ef-bad4-e440a01b0372",
+        "fermi_energy_unshifted_eV": 11.90302167,
+        "fermi_energy_used_by_skeaf_eV": 11.853021340583036,
+        "bands_crossing_fermi": [
+          7,
+          8,
+          9
+        ],
+        "bands": {
+          "band7": {
+            "frequency_arraydata_uuid": "e7fcf2fd-8cc5-4508-887c-4184318980e8",
+            "output_parameters_uuid": "689bd90f-984d-4786-b4fc-372f4f411405"
+          },
+          "band8": {
+            "frequency_arraydata_uuid": "254581fd-5a94-4510-8f4f-1d3a8b177d37",
+            "output_parameters_uuid": "fe8f7395-5e4f-498e-8c3d-53d9d376b736"
+          },
+          "band9": {
+            "frequency_arraydata_uuid": "ab8b9a8e-d187-42f1-8b88-3aa34a3397c2",
+            "output_parameters_uuid": "815e8827-b7b0-4db5-98c8-3e816bdf032e"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL-50meV",
+        "fermi_shift_eV": -0.05,
+        "mf_path": "110_111",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "9480f959-d0f1-4756-8c7b-8089bca77686",
+        "fermi_energy_unshifted_eV": 11.90302167,
+        "fermi_energy_used_by_skeaf_eV": 11.853021340583036,
+        "bands_crossing_fermi": [
+          7,
+          8,
+          9
+        ],
+        "bands": {
+          "band7": {
+            "frequency_arraydata_uuid": "40aa0338-9102-421a-839d-142767a97645",
+            "output_parameters_uuid": "195bcd11-b22b-478b-aee9-0fbd164a5d4e"
+          },
+          "band8": {
+            "frequency_arraydata_uuid": "85cf7b14-db7e-4cb6-bc44-7ea1ad06ee3b",
+            "output_parameters_uuid": "f4ca4c43-d3b7-45e2-a747-3849fc680d82"
+          },
+          "band9": {
+            "frequency_arraydata_uuid": "f86ebba9-168d-4513-8c6c-83c9bfa3914e",
+            "output_parameters_uuid": "b6eab4eb-dbc3-4706-8b4b-3dea1d14c85d"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL-50meV",
+        "fermi_shift_eV": -0.05,
+        "mf_path": "111_001",
+        "mf_start": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "001",
+          "theta": 0.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "0ac1fc8f-ec1a-4b5b-910e-a40ec9c3a646",
+        "fermi_energy_unshifted_eV": 11.90302167,
+        "fermi_energy_used_by_skeaf_eV": 11.853021340583036,
+        "bands_crossing_fermi": [
+          7,
+          8,
+          9
+        ],
+        "bands": {
+          "band7": {
+            "frequency_arraydata_uuid": "e1f23b79-af5a-4e9b-be24-a39c709485d7",
+            "output_parameters_uuid": "ca40196f-eaaa-431e-a74b-02e478df855a"
+          },
+          "band8": {
+            "frequency_arraydata_uuid": "d2a0b9ec-e818-497c-81ab-6c74b933ca7f",
+            "output_parameters_uuid": "9d10f148-436f-4971-9f6c-9ac7585fc4a7"
+          },
+          "band9": {
+            "frequency_arraydata_uuid": "23fbfeaa-a19e-4426-a7b7-14c4e398f03b",
+            "output_parameters_uuid": "a286557c-b6d2-43d3-8ab8-660708bdab22"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "unshifted_fermi",
+        "fermi_shift_eV": 0.0,
+        "mf_path": "100_110",
+        "mf_start": {
+          "name": "100",
+          "theta": 90.0,
+          "phi": 0.0
+        },
+        "mf_end": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "b89027db-aba4-48f4-a92e-6b0233e89e8d",
+        "fermi_energy_unshifted_eV": 11.90302167,
+        "fermi_energy_used_by_skeaf_eV": 11.903022262810039,
+        "bands_crossing_fermi": [
+          7,
+          8,
+          9
+        ],
+        "bands": {
+          "band7": {
+            "frequency_arraydata_uuid": "821fe989-ef6a-488d-94a4-d51b43a4ce39",
+            "output_parameters_uuid": "dcbd6d7f-f17c-4c87-a5f4-30b90e7fc523"
+          },
+          "band8": {
+            "frequency_arraydata_uuid": "6b8ac65f-c15e-42f8-8972-d3bf5af0309f",
+            "output_parameters_uuid": "12dea892-81e2-4894-b0d5-1a16bee39627"
+          },
+          "band9": {
+            "frequency_arraydata_uuid": "a6f1b9a8-0811-4495-a7f2-d08d71ff5b34",
+            "output_parameters_uuid": "e81eed5c-442f-483d-8aea-ca2528286769"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "unshifted_fermi",
+        "fermi_shift_eV": 0.0,
+        "mf_path": "110_010",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "010",
+          "theta": 90.0,
+          "phi": 90.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "63b6a985-0e9f-4e9f-8b9e-af0551c61e57",
+        "fermi_energy_unshifted_eV": 11.90302167,
+        "fermi_energy_used_by_skeaf_eV": 11.903022262810039,
+        "bands_crossing_fermi": [
+          7,
+          8,
+          9
+        ],
+        "bands": {
+          "band7": {
+            "frequency_arraydata_uuid": "9fbf059c-e0b9-4f78-91d0-34e68f9c0260",
+            "output_parameters_uuid": "99319a06-f996-450e-a469-ea8ba74abb77"
+          },
+          "band8": {
+            "frequency_arraydata_uuid": "298b4085-7113-4edb-b131-1fc3c12f25c4",
+            "output_parameters_uuid": "6fdd107b-06a8-4079-b6b1-b62a470a8d3f"
+          },
+          "band9": {
+            "frequency_arraydata_uuid": "6dab640f-82b1-47c2-b76b-a5f40d091860",
+            "output_parameters_uuid": "d56ef277-1bb4-4852-8235-f5b4c2a63442"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "unshifted_fermi",
+        "fermi_shift_eV": 0.0,
+        "mf_path": "110_101",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "101",
+          "theta": 45.0,
+          "phi": 0.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "637d7b74-5c94-4ce2-b143-03db6a7a509b",
+        "fermi_energy_unshifted_eV": 11.90302167,
+        "fermi_energy_used_by_skeaf_eV": 11.903022262810039,
+        "bands_crossing_fermi": [
+          7,
+          8,
+          9
+        ],
+        "bands": {
+          "band7": {
+            "frequency_arraydata_uuid": "22e8d2e8-4075-4e6f-89d7-e0a37e0e5f1e",
+            "output_parameters_uuid": "a22696d6-25a1-4fdf-8658-07a6692456cb"
+          },
+          "band8": {
+            "frequency_arraydata_uuid": "0ce2aeae-c9c9-4065-b00a-9352f86e8971",
+            "output_parameters_uuid": "f679ddc4-0320-4d25-a66b-c87a5a71e83a"
+          },
+          "band9": {
+            "frequency_arraydata_uuid": "22485230-c0ca-4503-ac47-67b8acf0095a",
+            "output_parameters_uuid": "82f65d24-ab47-47d7-ae26-32ba2f806d5f"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "unshifted_fermi",
+        "fermi_shift_eV": 0.0,
+        "mf_path": "110_111",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "f3fe3d4d-a03c-496c-85ce-7f945bbed20d",
+        "fermi_energy_unshifted_eV": 11.90302167,
+        "fermi_energy_used_by_skeaf_eV": 11.903022262810039,
+        "bands_crossing_fermi": [
+          7,
+          8,
+          9
+        ],
+        "bands": {
+          "band7": {
+            "frequency_arraydata_uuid": "b494336f-8330-47b0-8570-9842f7d7eacc",
+            "output_parameters_uuid": "7b920a13-a2a4-4342-a10d-fad9178bf300"
+          },
+          "band8": {
+            "frequency_arraydata_uuid": "2ee26042-7c8f-4005-93a4-2c50711f2da3",
+            "output_parameters_uuid": "7e1f7c70-0ef8-435f-a7fc-b9a1835e0b52"
+          },
+          "band9": {
+            "frequency_arraydata_uuid": "a63bf178-dfc3-479d-bbb1-740667fa6a8f",
+            "output_parameters_uuid": "34c160a7-4467-4198-b4db-f7cb1e2cb611"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "unshifted_fermi",
+        "fermi_shift_eV": 0.0,
+        "mf_path": "111_001",
+        "mf_start": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "001",
+          "theta": 0.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "76abdd6c-876c-4f63-867c-400ad40019f6",
+        "fermi_energy_unshifted_eV": 11.90302167,
+        "fermi_energy_used_by_skeaf_eV": 11.903022262810039,
+        "bands_crossing_fermi": [
+          7,
+          8,
+          9
+        ],
+        "bands": {
+          "band7": {
+            "frequency_arraydata_uuid": "dce7c72d-9f76-4ad4-8903-9663bf93ea62",
+            "output_parameters_uuid": "4f72d419-6635-4d95-9f49-6135f4920ef1"
+          },
+          "band8": {
+            "frequency_arraydata_uuid": "dd067cfb-7e25-48ce-a9a1-60bad7497611",
+            "output_parameters_uuid": "908b0284-400d-4c4c-9ae5-6269f05e67af"
+          },
+          "band9": {
+            "frequency_arraydata_uuid": "02d02148-2543-4a86-996b-38900328f024",
+            "output_parameters_uuid": "9d2669be-e827-49f4-bb02-dbb7ecf7e27c"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL+50meV",
+        "fermi_shift_eV": 0.05,
+        "mf_path": "100_110",
+        "mf_start": {
+          "name": "100",
+          "theta": 90.0,
+          "phi": 0.0
+        },
+        "mf_end": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "aa35ebea-8d7b-4ddd-9fe4-3a335c8393d3",
+        "fermi_energy_unshifted_eV": 11.90302167,
+        "fermi_energy_used_by_skeaf_eV": 11.95302318503704,
+        "bands_crossing_fermi": [
+          7,
+          8,
+          9
+        ],
+        "bands": {
+          "band7": {
+            "frequency_arraydata_uuid": "83979e51-abaa-4377-a265-ffc723e04fe3",
+            "output_parameters_uuid": "e7fdfd8b-e1f9-4bdd-b461-9cb3c01ed348"
+          },
+          "band8": {
+            "frequency_arraydata_uuid": "645dd8ca-21a9-4630-85fb-930b92526164",
+            "output_parameters_uuid": "c5028df6-aabf-42d7-8795-f6ab949a4320"
+          },
+          "band9": {
+            "frequency_arraydata_uuid": "1925d74d-6420-4b78-82bf-e1909cd2b3ee",
+            "output_parameters_uuid": "bd319fa4-a33a-47be-a44f-d24811743ecb"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL+50meV",
+        "fermi_shift_eV": 0.05,
+        "mf_path": "110_010",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "010",
+          "theta": 90.0,
+          "phi": 90.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "8336269a-9f41-4fa0-939f-72de77c464ab",
+        "fermi_energy_unshifted_eV": 11.90302167,
+        "fermi_energy_used_by_skeaf_eV": 11.95302318503704,
+        "bands_crossing_fermi": [
+          7,
+          8,
+          9
+        ],
+        "bands": {
+          "band7": {
+            "frequency_arraydata_uuid": "ab296fae-01c5-4982-9049-9d7cb619e847",
+            "output_parameters_uuid": "bd34dfa5-8b68-4a25-bccb-7daba9dd4dc8"
+          },
+          "band8": {
+            "frequency_arraydata_uuid": "9fd7531a-2529-4bbf-8679-cd69c4082f60",
+            "output_parameters_uuid": "f27b232b-78c8-4fc6-92ff-79064ca1193d"
+          },
+          "band9": {
+            "frequency_arraydata_uuid": "5487b34b-6f4c-4b1c-8cc3-0a2498bded52",
+            "output_parameters_uuid": "9ccdac1e-e1bd-4b59-9427-a4ca2f9cc302"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL+50meV",
+        "fermi_shift_eV": 0.05,
+        "mf_path": "110_101",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "101",
+          "theta": 45.0,
+          "phi": 0.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "f051c4db-a0a5-482d-985d-271c7fe36c2d",
+        "fermi_energy_unshifted_eV": 11.90302167,
+        "fermi_energy_used_by_skeaf_eV": 11.95302318503704,
+        "bands_crossing_fermi": [
+          7,
+          8,
+          9
+        ],
+        "bands": {
+          "band7": {
+            "frequency_arraydata_uuid": "0add66df-d445-42ad-94f5-b7a5120885ae",
+            "output_parameters_uuid": "f73cf8bd-0913-43d5-8b80-7749a6b75b53"
+          },
+          "band8": {
+            "frequency_arraydata_uuid": "2419c0a5-cf1b-4ce7-9f2a-20b0833903cd",
+            "output_parameters_uuid": "7c63205b-c94b-4044-92af-caa3c302fd03"
+          },
+          "band9": {
+            "frequency_arraydata_uuid": "91d99bf9-46eb-4f77-9456-cfa649d42ddd",
+            "output_parameters_uuid": "0da93ab8-d45a-4c4a-89a5-e10a4263098d"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL+50meV",
+        "fermi_shift_eV": 0.05,
+        "mf_path": "110_111",
+        "mf_start": {
+          "name": "110",
+          "theta": 90.0,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "8f232790-aac3-4c36-b1de-9446aba3075a",
+        "fermi_energy_unshifted_eV": 11.90302167,
+        "fermi_energy_used_by_skeaf_eV": 11.95302318503704,
+        "bands_crossing_fermi": [
+          7,
+          8,
+          9
+        ],
+        "bands": {
+          "band7": {
+            "frequency_arraydata_uuid": "76fa78b3-87b2-42f1-bd41-ab293fb32bc7",
+            "output_parameters_uuid": "0787e352-13ff-42f7-adad-d4be2b1b455d"
+          },
+          "band8": {
+            "frequency_arraydata_uuid": "4cabe6d9-ad3a-420c-af57-8254ec00ec4d",
+            "output_parameters_uuid": "202ec8fd-4cf4-4507-9ae7-ca5be94cce17"
+          },
+          "band9": {
+            "frequency_arraydata_uuid": "7a62864b-6686-4fdb-b7ab-c06a8b290ea9",
+            "output_parameters_uuid": "daf5826c-f4e9-46ff-bebe-2ccd413d467c"
+          }
+        }
+      },
+      {
+        "fermi_shift_label": "FL+50meV",
+        "fermi_shift_eV": 0.05,
+        "mf_path": "111_001",
+        "mf_start": {
+          "name": "111",
+          "theta": 54.74,
+          "phi": 45.0
+        },
+        "mf_end": {
+          "name": "001",
+          "theta": 0.0,
+          "phi": 45.0
+        },
+        "num_rotation": 45,
+        "skeaf_workchain_uuid": "e8083db9-304f-4721-8f1c-d95f6d19c39c",
+        "fermi_energy_unshifted_eV": 11.90302167,
+        "fermi_energy_used_by_skeaf_eV": 11.95302318503704,
+        "bands_crossing_fermi": [
+          7,
+          8,
+          9
+        ],
+        "bands": {
+          "band7": {
+            "frequency_arraydata_uuid": "7377a468-508c-43a1-9ac0-22c4aa7935df",
+            "output_parameters_uuid": "f7fe5232-fb5a-44b6-a2c7-15c7332b342e"
+          },
+          "band8": {
+            "frequency_arraydata_uuid": "99e7d56b-f971-401a-af9c-5afceefba197",
+            "output_parameters_uuid": "0f772d53-7ea7-4a96-af5b-3e22d86163c6"
+          },
+          "band9": {
+            "frequency_arraydata_uuid": "dd114781-4f77-4637-819b-5a7137fdaf83",
+            "output_parameters_uuid": "5e203cf5-8a6e-4c4f-bf73-29440a3e9152"
+          }
+        }
+      }
+    ]
+  }
+]
